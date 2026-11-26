@@ -1,175 +1,7078 @@
 {
-  "format": 1,
-  "hiddenTypes": [],
-  "packs": [
+ "format": 1,
+ "hiddenTypes": [],
+ "packs": [
+  {
+   "id": "extra-1",
+   "title": "Extra 1",
+   "premium": true,
+   "levels": [
     {
-      "id": "extra-1",
-      "title": "Extra 1",
-      "premium": true,
-      "levels": [
-        {
-          "id": "extra1-clasico-01",
-          "type": "clasico",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261101,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-clasico-02",
-          "type": "clasico",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261102,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-siluetas-01",
-          "type": "siluetas",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261111,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-siluetas-02",
-          "type": "siluetas",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261112,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-escape-01",
-          "type": "escape",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261121,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-escape-02",
-          "type": "escape",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261122,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-capsulas-01",
-          "type": "capsulas",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261131,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-capsulas-02",
-          "type": "capsulas",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261132,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-conectados-01",
-          "type": "conectados",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261141,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-conectados-02",
-          "type": "conectados",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261142,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-puentes-01",
-          "type": "puentes",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261151,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-puentes-02",
-          "type": "puentes",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261152,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-flechas-01",
-          "type": "flechas",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261161,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-flechas-02",
-          "type": "flechas",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261162,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-diana-01",
-          "type": "diana",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261171,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-diana-02",
-          "type": "diana",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261172,
-          "sort": 102,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-espejo-01",
-          "type": "espejo",
-          "v": 1,
-          "difficulty": 21,
-          "seed": 261181,
-          "sort": 101,
-          "minBuild": 1
-        },
-        {
-          "id": "extra1-espejo-02",
-          "type": "espejo",
-          "v": 1,
-          "difficulty": 22,
-          "seed": 261182,
-          "sort": 102,
-          "minBuild": 1
-        }
-      ]
+     "id": "extra1-clasico-01",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261101,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-clasico-02",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261102,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-siluetas-01",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261111,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-siluetas-02",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261112,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-escape-01",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261121,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-escape-02",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261122,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-capsulas-01",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261131,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-capsulas-02",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261132,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-conectados-01",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261141,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-conectados-02",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261142,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-puentes-01",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261151,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-puentes-02",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261152,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-flechas-01",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261161,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-flechas-02",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261162,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-diana-01",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261171,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-diana-02",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261172,
+     "sort": 102,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-espejo-01",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 261181,
+     "sort": 101,
+     "minBuild": 1
+    },
+    {
+     "id": "extra1-espejo-02",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 261182,
+     "sort": 102,
+     "minBuild": 1
     }
-  ]
+   ]
+  },
+  {
+   "id": "coleccion-2",
+   "title": "Colección 2",
+   "premium": true,
+   "levels": [
+    {
+     "id": "c2-clasico-023",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 500023,
+     "sort": 223
+    },
+    {
+     "id": "c2-clasico-024",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 500024,
+     "sort": 224
+    },
+    {
+     "id": "c2-clasico-025",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 500025,
+     "sort": 225
+    },
+    {
+     "id": "c2-clasico-026",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 500026,
+     "sort": 226
+    },
+    {
+     "id": "c2-clasico-027",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500027,
+     "sort": 227
+    },
+    {
+     "id": "c2-clasico-028",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500028,
+     "sort": 228
+    },
+    {
+     "id": "c2-clasico-029",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500029,
+     "sort": 229
+    },
+    {
+     "id": "c2-clasico-030",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 500030,
+     "sort": 230
+    },
+    {
+     "id": "c2-clasico-031",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500031,
+     "sort": 231
+    },
+    {
+     "id": "c2-clasico-032",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500032,
+     "sort": 232
+    },
+    {
+     "id": "c2-clasico-033",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500033,
+     "sort": 233
+    },
+    {
+     "id": "c2-clasico-034",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500034,
+     "sort": 234
+    },
+    {
+     "id": "c2-clasico-035",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 500035,
+     "sort": 235
+    },
+    {
+     "id": "c2-clasico-036",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500036,
+     "sort": 236
+    },
+    {
+     "id": "c2-clasico-037",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500037,
+     "sort": 237
+    },
+    {
+     "id": "c2-clasico-038",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500038,
+     "sort": 238
+    },
+    {
+     "id": "c2-clasico-039",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500039,
+     "sort": 239
+    },
+    {
+     "id": "c2-clasico-040",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 500040,
+     "sort": 240
+    },
+    {
+     "id": "c2-clasico-041",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500041,
+     "sort": 241
+    },
+    {
+     "id": "c2-clasico-042",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500042,
+     "sort": 242
+    },
+    {
+     "id": "c2-clasico-043",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500043,
+     "sort": 243
+    },
+    {
+     "id": "c2-clasico-044",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500044,
+     "sort": 244
+    },
+    {
+     "id": "c2-clasico-045",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 500045,
+     "sort": 245
+    },
+    {
+     "id": "c2-clasico-046",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500046,
+     "sort": 246
+    },
+    {
+     "id": "c2-clasico-047",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500047,
+     "sort": 247
+    },
+    {
+     "id": "c2-clasico-048",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500048,
+     "sort": 248
+    },
+    {
+     "id": "c2-clasico-049",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500049,
+     "sort": 249
+    },
+    {
+     "id": "c2-clasico-050",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 500050,
+     "sort": 250
+    },
+    {
+     "id": "c2-clasico-051",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500051,
+     "sort": 251
+    },
+    {
+     "id": "c2-clasico-052",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500052,
+     "sort": 252
+    },
+    {
+     "id": "c2-clasico-053",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500053,
+     "sort": 253
+    },
+    {
+     "id": "c2-clasico-054",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500054,
+     "sort": 254
+    },
+    {
+     "id": "c2-clasico-055",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 500055,
+     "sort": 255
+    },
+    {
+     "id": "c2-clasico-056",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500056,
+     "sort": 256
+    },
+    {
+     "id": "c2-clasico-057",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500057,
+     "sort": 257
+    },
+    {
+     "id": "c2-clasico-058",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500058,
+     "sort": 258
+    },
+    {
+     "id": "c2-clasico-059",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500059,
+     "sort": 259
+    },
+    {
+     "id": "c2-clasico-060",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 500060,
+     "sort": 260
+    },
+    {
+     "id": "c2-clasico-061",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500061,
+     "sort": 261
+    },
+    {
+     "id": "c2-clasico-062",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500062,
+     "sort": 262
+    },
+    {
+     "id": "c2-clasico-063",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500063,
+     "sort": 263
+    },
+    {
+     "id": "c2-clasico-064",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500064,
+     "sort": 264
+    },
+    {
+     "id": "c2-clasico-065",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500065,
+     "sort": 265
+    },
+    {
+     "id": "c2-clasico-066",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500066,
+     "sort": 266
+    },
+    {
+     "id": "c2-clasico-067",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500067,
+     "sort": 267
+    },
+    {
+     "id": "c2-clasico-068",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500068,
+     "sort": 268
+    },
+    {
+     "id": "c2-clasico-069",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500069,
+     "sort": 269
+    },
+    {
+     "id": "c2-clasico-070",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 500070,
+     "sort": 270
+    },
+    {
+     "id": "c2-clasico-071",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500071,
+     "sort": 271
+    },
+    {
+     "id": "c2-clasico-072",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500072,
+     "sort": 272
+    },
+    {
+     "id": "c2-clasico-073",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500073,
+     "sort": 273
+    },
+    {
+     "id": "c2-clasico-074",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500074,
+     "sort": 274
+    },
+    {
+     "id": "c2-clasico-075",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 500075,
+     "sort": 275
+    },
+    {
+     "id": "c2-clasico-076",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500076,
+     "sort": 276
+    },
+    {
+     "id": "c2-clasico-077",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500077,
+     "sort": 277
+    },
+    {
+     "id": "c2-clasico-078",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 500078,
+     "sort": 278
+    },
+    {
+     "id": "c2-clasico-079",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 500079,
+     "sort": 279
+    },
+    {
+     "id": "c2-clasico-080",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 500080,
+     "sort": 280
+    },
+    {
+     "id": "c2-clasico-081",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 500081,
+     "sort": 281
+    },
+    {
+     "id": "c2-clasico-082",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 500082,
+     "sort": 282
+    },
+    {
+     "id": "c2-clasico-083",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 500083,
+     "sort": 283
+    },
+    {
+     "id": "c2-clasico-084",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 500084,
+     "sort": 284
+    },
+    {
+     "id": "c2-clasico-085",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500085,
+     "sort": 285
+    },
+    {
+     "id": "c2-clasico-086",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 500086,
+     "sort": 286
+    },
+    {
+     "id": "c2-clasico-087",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 500087,
+     "sort": 287
+    },
+    {
+     "id": "c2-clasico-088",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 500088,
+     "sort": 288
+    },
+    {
+     "id": "c2-clasico-089",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 500089,
+     "sort": 289
+    },
+    {
+     "id": "c2-clasico-090",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 500090,
+     "sort": 290
+    },
+    {
+     "id": "c2-clasico-091",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 500091,
+     "sort": 291
+    },
+    {
+     "id": "c2-clasico-092",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 500092,
+     "sort": 292
+    },
+    {
+     "id": "c2-clasico-093",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 500093,
+     "sort": 293
+    },
+    {
+     "id": "c2-clasico-094",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 500094,
+     "sort": 294
+    },
+    {
+     "id": "c2-clasico-095",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 500095,
+     "sort": 295
+    },
+    {
+     "id": "c2-clasico-096",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 500096,
+     "sort": 296
+    },
+    {
+     "id": "c2-clasico-097",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 500097,
+     "sort": 297
+    },
+    {
+     "id": "c2-clasico-098",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 500098,
+     "sort": 298
+    },
+    {
+     "id": "c2-clasico-099",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 500099,
+     "sort": 299
+    },
+    {
+     "id": "c2-clasico-100",
+     "type": "clasico",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 500100,
+     "sort": 300
+    },
+    {
+     "id": "c2-siluetas-023",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 501023,
+     "sort": 223
+    },
+    {
+     "id": "c2-siluetas-024",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 501024,
+     "sort": 224
+    },
+    {
+     "id": "c2-siluetas-025",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 501025,
+     "sort": 225
+    },
+    {
+     "id": "c2-siluetas-026",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 501026,
+     "sort": 226
+    },
+    {
+     "id": "c2-siluetas-027",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501027,
+     "sort": 227
+    },
+    {
+     "id": "c2-siluetas-028",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501028,
+     "sort": 228
+    },
+    {
+     "id": "c2-siluetas-029",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501029,
+     "sort": 229
+    },
+    {
+     "id": "c2-siluetas-030",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 501030,
+     "sort": 230
+    },
+    {
+     "id": "c2-siluetas-031",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501031,
+     "sort": 231
+    },
+    {
+     "id": "c2-siluetas-032",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501032,
+     "sort": 232
+    },
+    {
+     "id": "c2-siluetas-033",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501033,
+     "sort": 233
+    },
+    {
+     "id": "c2-siluetas-034",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501034,
+     "sort": 234
+    },
+    {
+     "id": "c2-siluetas-035",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 501035,
+     "sort": 235
+    },
+    {
+     "id": "c2-siluetas-036",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501036,
+     "sort": 236
+    },
+    {
+     "id": "c2-siluetas-037",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501037,
+     "sort": 237
+    },
+    {
+     "id": "c2-siluetas-038",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501038,
+     "sort": 238
+    },
+    {
+     "id": "c2-siluetas-039",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501039,
+     "sort": 239
+    },
+    {
+     "id": "c2-siluetas-040",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 501040,
+     "sort": 240
+    },
+    {
+     "id": "c2-siluetas-041",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501041,
+     "sort": 241
+    },
+    {
+     "id": "c2-siluetas-042",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501042,
+     "sort": 242
+    },
+    {
+     "id": "c2-siluetas-043",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501043,
+     "sort": 243
+    },
+    {
+     "id": "c2-siluetas-044",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501044,
+     "sort": 244
+    },
+    {
+     "id": "c2-siluetas-045",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 501045,
+     "sort": 245
+    },
+    {
+     "id": "c2-siluetas-046",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501046,
+     "sort": 246
+    },
+    {
+     "id": "c2-siluetas-047",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501047,
+     "sort": 247
+    },
+    {
+     "id": "c2-siluetas-048",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501048,
+     "sort": 248
+    },
+    {
+     "id": "c2-siluetas-049",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501049,
+     "sort": 249
+    },
+    {
+     "id": "c2-siluetas-050",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 501050,
+     "sort": 250
+    },
+    {
+     "id": "c2-siluetas-051",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501051,
+     "sort": 251
+    },
+    {
+     "id": "c2-siluetas-052",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501052,
+     "sort": 252
+    },
+    {
+     "id": "c2-siluetas-053",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501053,
+     "sort": 253
+    },
+    {
+     "id": "c2-siluetas-054",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501054,
+     "sort": 254
+    },
+    {
+     "id": "c2-siluetas-055",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 501055,
+     "sort": 255
+    },
+    {
+     "id": "c2-siluetas-056",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501056,
+     "sort": 256
+    },
+    {
+     "id": "c2-siluetas-057",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501057,
+     "sort": 257
+    },
+    {
+     "id": "c2-siluetas-058",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501058,
+     "sort": 258
+    },
+    {
+     "id": "c2-siluetas-059",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501059,
+     "sort": 259
+    },
+    {
+     "id": "c2-siluetas-060",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 501060,
+     "sort": 260
+    },
+    {
+     "id": "c2-siluetas-061",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501061,
+     "sort": 261
+    },
+    {
+     "id": "c2-siluetas-062",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501062,
+     "sort": 262
+    },
+    {
+     "id": "c2-siluetas-063",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501063,
+     "sort": 263
+    },
+    {
+     "id": "c2-siluetas-064",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501064,
+     "sort": 264
+    },
+    {
+     "id": "c2-siluetas-065",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501065,
+     "sort": 265
+    },
+    {
+     "id": "c2-siluetas-066",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501066,
+     "sort": 266
+    },
+    {
+     "id": "c2-siluetas-067",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501067,
+     "sort": 267
+    },
+    {
+     "id": "c2-siluetas-068",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501068,
+     "sort": 268
+    },
+    {
+     "id": "c2-siluetas-069",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501069,
+     "sort": 269
+    },
+    {
+     "id": "c2-siluetas-070",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 501070,
+     "sort": 270
+    },
+    {
+     "id": "c2-siluetas-071",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501071,
+     "sort": 271
+    },
+    {
+     "id": "c2-siluetas-072",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501072,
+     "sort": 272
+    },
+    {
+     "id": "c2-siluetas-073",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501073,
+     "sort": 273
+    },
+    {
+     "id": "c2-siluetas-074",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501074,
+     "sort": 274
+    },
+    {
+     "id": "c2-siluetas-075",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 501075,
+     "sort": 275
+    },
+    {
+     "id": "c2-siluetas-076",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501076,
+     "sort": 276
+    },
+    {
+     "id": "c2-siluetas-077",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501077,
+     "sort": 277
+    },
+    {
+     "id": "c2-siluetas-078",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 501078,
+     "sort": 278
+    },
+    {
+     "id": "c2-siluetas-079",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 501079,
+     "sort": 279
+    },
+    {
+     "id": "c2-siluetas-080",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 501080,
+     "sort": 280
+    },
+    {
+     "id": "c2-siluetas-081",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 501081,
+     "sort": 281
+    },
+    {
+     "id": "c2-siluetas-082",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 501082,
+     "sort": 282
+    },
+    {
+     "id": "c2-siluetas-083",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 501083,
+     "sort": 283
+    },
+    {
+     "id": "c2-siluetas-084",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 501084,
+     "sort": 284
+    },
+    {
+     "id": "c2-siluetas-085",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501085,
+     "sort": 285
+    },
+    {
+     "id": "c2-siluetas-086",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 501086,
+     "sort": 286
+    },
+    {
+     "id": "c2-siluetas-087",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 501087,
+     "sort": 287
+    },
+    {
+     "id": "c2-siluetas-088",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 501088,
+     "sort": 288
+    },
+    {
+     "id": "c2-siluetas-089",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 501089,
+     "sort": 289
+    },
+    {
+     "id": "c2-siluetas-090",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 501090,
+     "sort": 290
+    },
+    {
+     "id": "c2-siluetas-091",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 501091,
+     "sort": 291
+    },
+    {
+     "id": "c2-siluetas-092",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 501092,
+     "sort": 292
+    },
+    {
+     "id": "c2-siluetas-093",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 501093,
+     "sort": 293
+    },
+    {
+     "id": "c2-siluetas-094",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 501094,
+     "sort": 294
+    },
+    {
+     "id": "c2-siluetas-095",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 501095,
+     "sort": 295
+    },
+    {
+     "id": "c2-siluetas-096",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 501096,
+     "sort": 296
+    },
+    {
+     "id": "c2-siluetas-097",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 501097,
+     "sort": 297
+    },
+    {
+     "id": "c2-siluetas-098",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 501098,
+     "sort": 298
+    },
+    {
+     "id": "c2-siluetas-099",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 501099,
+     "sort": 299
+    },
+    {
+     "id": "c2-siluetas-100",
+     "type": "siluetas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 501100,
+     "sort": 300
+    },
+    {
+     "id": "c2-escape-023",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 502023,
+     "sort": 223
+    },
+    {
+     "id": "c2-escape-024",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 502024,
+     "sort": 224
+    },
+    {
+     "id": "c2-escape-025",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 502025,
+     "sort": 225
+    },
+    {
+     "id": "c2-escape-026",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 502026,
+     "sort": 226
+    },
+    {
+     "id": "c2-escape-027",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502027,
+     "sort": 227
+    },
+    {
+     "id": "c2-escape-028",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502028,
+     "sort": 228
+    },
+    {
+     "id": "c2-escape-029",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502029,
+     "sort": 229
+    },
+    {
+     "id": "c2-escape-030",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 502030,
+     "sort": 230
+    },
+    {
+     "id": "c2-escape-031",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502031,
+     "sort": 231
+    },
+    {
+     "id": "c2-escape-032",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502032,
+     "sort": 232
+    },
+    {
+     "id": "c2-escape-033",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502033,
+     "sort": 233
+    },
+    {
+     "id": "c2-escape-034",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502034,
+     "sort": 234
+    },
+    {
+     "id": "c2-escape-035",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 502035,
+     "sort": 235
+    },
+    {
+     "id": "c2-escape-036",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502036,
+     "sort": 236
+    },
+    {
+     "id": "c2-escape-037",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502037,
+     "sort": 237
+    },
+    {
+     "id": "c2-escape-038",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502038,
+     "sort": 238
+    },
+    {
+     "id": "c2-escape-039",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502039,
+     "sort": 239
+    },
+    {
+     "id": "c2-escape-040",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 502040,
+     "sort": 240
+    },
+    {
+     "id": "c2-escape-041",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502041,
+     "sort": 241
+    },
+    {
+     "id": "c2-escape-042",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502042,
+     "sort": 242
+    },
+    {
+     "id": "c2-escape-043",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502043,
+     "sort": 243
+    },
+    {
+     "id": "c2-escape-044",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502044,
+     "sort": 244
+    },
+    {
+     "id": "c2-escape-045",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 502045,
+     "sort": 245
+    },
+    {
+     "id": "c2-escape-046",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502046,
+     "sort": 246
+    },
+    {
+     "id": "c2-escape-047",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502047,
+     "sort": 247
+    },
+    {
+     "id": "c2-escape-048",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502048,
+     "sort": 248
+    },
+    {
+     "id": "c2-escape-049",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502049,
+     "sort": 249
+    },
+    {
+     "id": "c2-escape-050",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 502050,
+     "sort": 250
+    },
+    {
+     "id": "c2-escape-051",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502051,
+     "sort": 251
+    },
+    {
+     "id": "c2-escape-052",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502052,
+     "sort": 252
+    },
+    {
+     "id": "c2-escape-053",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502053,
+     "sort": 253
+    },
+    {
+     "id": "c2-escape-054",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502054,
+     "sort": 254
+    },
+    {
+     "id": "c2-escape-055",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 502055,
+     "sort": 255
+    },
+    {
+     "id": "c2-escape-056",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502056,
+     "sort": 256
+    },
+    {
+     "id": "c2-escape-057",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502057,
+     "sort": 257
+    },
+    {
+     "id": "c2-escape-058",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502058,
+     "sort": 258
+    },
+    {
+     "id": "c2-escape-059",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502059,
+     "sort": 259
+    },
+    {
+     "id": "c2-escape-060",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 502060,
+     "sort": 260
+    },
+    {
+     "id": "c2-escape-061",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502061,
+     "sort": 261
+    },
+    {
+     "id": "c2-escape-062",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502062,
+     "sort": 262
+    },
+    {
+     "id": "c2-escape-063",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502063,
+     "sort": 263
+    },
+    {
+     "id": "c2-escape-064",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502064,
+     "sort": 264
+    },
+    {
+     "id": "c2-escape-065",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502065,
+     "sort": 265
+    },
+    {
+     "id": "c2-escape-066",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502066,
+     "sort": 266
+    },
+    {
+     "id": "c2-escape-067",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502067,
+     "sort": 267
+    },
+    {
+     "id": "c2-escape-068",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502068,
+     "sort": 268
+    },
+    {
+     "id": "c2-escape-069",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502069,
+     "sort": 269
+    },
+    {
+     "id": "c2-escape-070",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 502070,
+     "sort": 270
+    },
+    {
+     "id": "c2-escape-071",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502071,
+     "sort": 271
+    },
+    {
+     "id": "c2-escape-072",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502072,
+     "sort": 272
+    },
+    {
+     "id": "c2-escape-073",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502073,
+     "sort": 273
+    },
+    {
+     "id": "c2-escape-074",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502074,
+     "sort": 274
+    },
+    {
+     "id": "c2-escape-075",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 502075,
+     "sort": 275
+    },
+    {
+     "id": "c2-escape-076",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502076,
+     "sort": 276
+    },
+    {
+     "id": "c2-escape-077",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502077,
+     "sort": 277
+    },
+    {
+     "id": "c2-escape-078",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 502078,
+     "sort": 278
+    },
+    {
+     "id": "c2-escape-079",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 502079,
+     "sort": 279
+    },
+    {
+     "id": "c2-escape-080",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 502080,
+     "sort": 280
+    },
+    {
+     "id": "c2-escape-081",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 502081,
+     "sort": 281
+    },
+    {
+     "id": "c2-escape-082",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 502082,
+     "sort": 282
+    },
+    {
+     "id": "c2-escape-083",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 502083,
+     "sort": 283
+    },
+    {
+     "id": "c2-escape-084",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 502084,
+     "sort": 284
+    },
+    {
+     "id": "c2-escape-085",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502085,
+     "sort": 285
+    },
+    {
+     "id": "c2-escape-086",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 502086,
+     "sort": 286
+    },
+    {
+     "id": "c2-escape-087",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 502087,
+     "sort": 287
+    },
+    {
+     "id": "c2-escape-088",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 502088,
+     "sort": 288
+    },
+    {
+     "id": "c2-escape-089",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 502089,
+     "sort": 289
+    },
+    {
+     "id": "c2-escape-090",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 502090,
+     "sort": 290
+    },
+    {
+     "id": "c2-escape-091",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 502091,
+     "sort": 291
+    },
+    {
+     "id": "c2-escape-092",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 502092,
+     "sort": 292
+    },
+    {
+     "id": "c2-escape-093",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 502093,
+     "sort": 293
+    },
+    {
+     "id": "c2-escape-094",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 502094,
+     "sort": 294
+    },
+    {
+     "id": "c2-escape-095",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 502095,
+     "sort": 295
+    },
+    {
+     "id": "c2-escape-096",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 502096,
+     "sort": 296
+    },
+    {
+     "id": "c2-escape-097",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 502097,
+     "sort": 297
+    },
+    {
+     "id": "c2-escape-098",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 502098,
+     "sort": 298
+    },
+    {
+     "id": "c2-escape-099",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 502099,
+     "sort": 299
+    },
+    {
+     "id": "c2-escape-100",
+     "type": "escape",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 502100,
+     "sort": 300
+    },
+    {
+     "id": "c2-capsulas-023",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 503023,
+     "sort": 223
+    },
+    {
+     "id": "c2-capsulas-024",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 503024,
+     "sort": 224
+    },
+    {
+     "id": "c2-capsulas-025",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 503025,
+     "sort": 225
+    },
+    {
+     "id": "c2-capsulas-026",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 503026,
+     "sort": 226
+    },
+    {
+     "id": "c2-capsulas-027",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503027,
+     "sort": 227
+    },
+    {
+     "id": "c2-capsulas-028",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503028,
+     "sort": 228
+    },
+    {
+     "id": "c2-capsulas-029",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503029,
+     "sort": 229
+    },
+    {
+     "id": "c2-capsulas-030",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 503030,
+     "sort": 230
+    },
+    {
+     "id": "c2-capsulas-031",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503031,
+     "sort": 231
+    },
+    {
+     "id": "c2-capsulas-032",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503032,
+     "sort": 232
+    },
+    {
+     "id": "c2-capsulas-033",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503033,
+     "sort": 233
+    },
+    {
+     "id": "c2-capsulas-034",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503034,
+     "sort": 234
+    },
+    {
+     "id": "c2-capsulas-035",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 503035,
+     "sort": 235
+    },
+    {
+     "id": "c2-capsulas-036",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503036,
+     "sort": 236
+    },
+    {
+     "id": "c2-capsulas-037",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503037,
+     "sort": 237
+    },
+    {
+     "id": "c2-capsulas-038",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503038,
+     "sort": 238
+    },
+    {
+     "id": "c2-capsulas-039",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503039,
+     "sort": 239
+    },
+    {
+     "id": "c2-capsulas-040",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 503040,
+     "sort": 240
+    },
+    {
+     "id": "c2-capsulas-041",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503041,
+     "sort": 241
+    },
+    {
+     "id": "c2-capsulas-042",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503042,
+     "sort": 242
+    },
+    {
+     "id": "c2-capsulas-043",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503043,
+     "sort": 243
+    },
+    {
+     "id": "c2-capsulas-044",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503044,
+     "sort": 244
+    },
+    {
+     "id": "c2-capsulas-045",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 503045,
+     "sort": 245
+    },
+    {
+     "id": "c2-capsulas-046",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503046,
+     "sort": 246
+    },
+    {
+     "id": "c2-capsulas-047",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503047,
+     "sort": 247
+    },
+    {
+     "id": "c2-capsulas-048",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503048,
+     "sort": 248
+    },
+    {
+     "id": "c2-capsulas-049",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503049,
+     "sort": 249
+    },
+    {
+     "id": "c2-capsulas-050",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 503050,
+     "sort": 250
+    },
+    {
+     "id": "c2-capsulas-051",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503051,
+     "sort": 251
+    },
+    {
+     "id": "c2-capsulas-052",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503052,
+     "sort": 252
+    },
+    {
+     "id": "c2-capsulas-053",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503053,
+     "sort": 253
+    },
+    {
+     "id": "c2-capsulas-054",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503054,
+     "sort": 254
+    },
+    {
+     "id": "c2-capsulas-055",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 503055,
+     "sort": 255
+    },
+    {
+     "id": "c2-capsulas-056",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503056,
+     "sort": 256
+    },
+    {
+     "id": "c2-capsulas-057",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503057,
+     "sort": 257
+    },
+    {
+     "id": "c2-capsulas-058",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503058,
+     "sort": 258
+    },
+    {
+     "id": "c2-capsulas-059",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503059,
+     "sort": 259
+    },
+    {
+     "id": "c2-capsulas-060",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 503060,
+     "sort": 260
+    },
+    {
+     "id": "c2-capsulas-061",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503061,
+     "sort": 261
+    },
+    {
+     "id": "c2-capsulas-062",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503062,
+     "sort": 262
+    },
+    {
+     "id": "c2-capsulas-063",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503063,
+     "sort": 263
+    },
+    {
+     "id": "c2-capsulas-064",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503064,
+     "sort": 264
+    },
+    {
+     "id": "c2-capsulas-065",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503065,
+     "sort": 265
+    },
+    {
+     "id": "c2-capsulas-066",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503066,
+     "sort": 266
+    },
+    {
+     "id": "c2-capsulas-067",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503067,
+     "sort": 267
+    },
+    {
+     "id": "c2-capsulas-068",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503068,
+     "sort": 268
+    },
+    {
+     "id": "c2-capsulas-069",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503069,
+     "sort": 269
+    },
+    {
+     "id": "c2-capsulas-070",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 503070,
+     "sort": 270
+    },
+    {
+     "id": "c2-capsulas-071",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503071,
+     "sort": 271
+    },
+    {
+     "id": "c2-capsulas-072",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503072,
+     "sort": 272
+    },
+    {
+     "id": "c2-capsulas-073",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503073,
+     "sort": 273
+    },
+    {
+     "id": "c2-capsulas-074",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503074,
+     "sort": 274
+    },
+    {
+     "id": "c2-capsulas-075",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 503075,
+     "sort": 275
+    },
+    {
+     "id": "c2-capsulas-076",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503076,
+     "sort": 276
+    },
+    {
+     "id": "c2-capsulas-077",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503077,
+     "sort": 277
+    },
+    {
+     "id": "c2-capsulas-078",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 503078,
+     "sort": 278
+    },
+    {
+     "id": "c2-capsulas-079",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 503079,
+     "sort": 279
+    },
+    {
+     "id": "c2-capsulas-080",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 503080,
+     "sort": 280
+    },
+    {
+     "id": "c2-capsulas-081",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 503081,
+     "sort": 281
+    },
+    {
+     "id": "c2-capsulas-082",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 503082,
+     "sort": 282
+    },
+    {
+     "id": "c2-capsulas-083",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 503083,
+     "sort": 283
+    },
+    {
+     "id": "c2-capsulas-084",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 503084,
+     "sort": 284
+    },
+    {
+     "id": "c2-capsulas-085",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503085,
+     "sort": 285
+    },
+    {
+     "id": "c2-capsulas-086",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 503086,
+     "sort": 286
+    },
+    {
+     "id": "c2-capsulas-087",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 503087,
+     "sort": 287
+    },
+    {
+     "id": "c2-capsulas-088",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 503088,
+     "sort": 288
+    },
+    {
+     "id": "c2-capsulas-089",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 503089,
+     "sort": 289
+    },
+    {
+     "id": "c2-capsulas-090",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 503090,
+     "sort": 290
+    },
+    {
+     "id": "c2-capsulas-091",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 503091,
+     "sort": 291
+    },
+    {
+     "id": "c2-capsulas-092",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 503092,
+     "sort": 292
+    },
+    {
+     "id": "c2-capsulas-093",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 503093,
+     "sort": 293
+    },
+    {
+     "id": "c2-capsulas-094",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 503094,
+     "sort": 294
+    },
+    {
+     "id": "c2-capsulas-095",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 503095,
+     "sort": 295
+    },
+    {
+     "id": "c2-capsulas-096",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 503096,
+     "sort": 296
+    },
+    {
+     "id": "c2-capsulas-097",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 503097,
+     "sort": 297
+    },
+    {
+     "id": "c2-capsulas-098",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 503098,
+     "sort": 298
+    },
+    {
+     "id": "c2-capsulas-099",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 503099,
+     "sort": 299
+    },
+    {
+     "id": "c2-capsulas-100",
+     "type": "capsulas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 503100,
+     "sort": 300
+    },
+    {
+     "id": "c2-conectados-023",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 504023,
+     "sort": 223
+    },
+    {
+     "id": "c2-conectados-024",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 504024,
+     "sort": 224
+    },
+    {
+     "id": "c2-conectados-025",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 504025,
+     "sort": 225
+    },
+    {
+     "id": "c2-conectados-026",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 504026,
+     "sort": 226
+    },
+    {
+     "id": "c2-conectados-027",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504027,
+     "sort": 227
+    },
+    {
+     "id": "c2-conectados-028",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504028,
+     "sort": 228
+    },
+    {
+     "id": "c2-conectados-029",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504029,
+     "sort": 229
+    },
+    {
+     "id": "c2-conectados-030",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 504030,
+     "sort": 230
+    },
+    {
+     "id": "c2-conectados-031",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504031,
+     "sort": 231
+    },
+    {
+     "id": "c2-conectados-032",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504032,
+     "sort": 232
+    },
+    {
+     "id": "c2-conectados-033",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504033,
+     "sort": 233
+    },
+    {
+     "id": "c2-conectados-034",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504034,
+     "sort": 234
+    },
+    {
+     "id": "c2-conectados-035",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 504035,
+     "sort": 235
+    },
+    {
+     "id": "c2-conectados-036",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504036,
+     "sort": 236
+    },
+    {
+     "id": "c2-conectados-037",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504037,
+     "sort": 237
+    },
+    {
+     "id": "c2-conectados-038",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504038,
+     "sort": 238
+    },
+    {
+     "id": "c2-conectados-039",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504039,
+     "sort": 239
+    },
+    {
+     "id": "c2-conectados-040",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 504040,
+     "sort": 240
+    },
+    {
+     "id": "c2-conectados-041",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504041,
+     "sort": 241
+    },
+    {
+     "id": "c2-conectados-042",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504042,
+     "sort": 242
+    },
+    {
+     "id": "c2-conectados-043",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504043,
+     "sort": 243
+    },
+    {
+     "id": "c2-conectados-044",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504044,
+     "sort": 244
+    },
+    {
+     "id": "c2-conectados-045",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 504045,
+     "sort": 245
+    },
+    {
+     "id": "c2-conectados-046",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504046,
+     "sort": 246
+    },
+    {
+     "id": "c2-conectados-047",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504047,
+     "sort": 247
+    },
+    {
+     "id": "c2-conectados-048",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504048,
+     "sort": 248
+    },
+    {
+     "id": "c2-conectados-049",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504049,
+     "sort": 249
+    },
+    {
+     "id": "c2-conectados-050",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 504050,
+     "sort": 250
+    },
+    {
+     "id": "c2-conectados-051",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504051,
+     "sort": 251
+    },
+    {
+     "id": "c2-conectados-052",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504052,
+     "sort": 252
+    },
+    {
+     "id": "c2-conectados-053",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504053,
+     "sort": 253
+    },
+    {
+     "id": "c2-conectados-054",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504054,
+     "sort": 254
+    },
+    {
+     "id": "c2-conectados-055",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 504055,
+     "sort": 255
+    },
+    {
+     "id": "c2-conectados-056",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504056,
+     "sort": 256
+    },
+    {
+     "id": "c2-conectados-057",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504057,
+     "sort": 257
+    },
+    {
+     "id": "c2-conectados-058",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504058,
+     "sort": 258
+    },
+    {
+     "id": "c2-conectados-059",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504059,
+     "sort": 259
+    },
+    {
+     "id": "c2-conectados-060",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 504060,
+     "sort": 260
+    },
+    {
+     "id": "c2-conectados-061",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504061,
+     "sort": 261
+    },
+    {
+     "id": "c2-conectados-062",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504062,
+     "sort": 262
+    },
+    {
+     "id": "c2-conectados-063",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504063,
+     "sort": 263
+    },
+    {
+     "id": "c2-conectados-064",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504064,
+     "sort": 264
+    },
+    {
+     "id": "c2-conectados-065",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504065,
+     "sort": 265
+    },
+    {
+     "id": "c2-conectados-066",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504066,
+     "sort": 266
+    },
+    {
+     "id": "c2-conectados-067",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504067,
+     "sort": 267
+    },
+    {
+     "id": "c2-conectados-068",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504068,
+     "sort": 268
+    },
+    {
+     "id": "c2-conectados-069",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504069,
+     "sort": 269
+    },
+    {
+     "id": "c2-conectados-070",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 504070,
+     "sort": 270
+    },
+    {
+     "id": "c2-conectados-071",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504071,
+     "sort": 271
+    },
+    {
+     "id": "c2-conectados-072",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504072,
+     "sort": 272
+    },
+    {
+     "id": "c2-conectados-073",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504073,
+     "sort": 273
+    },
+    {
+     "id": "c2-conectados-074",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504074,
+     "sort": 274
+    },
+    {
+     "id": "c2-conectados-075",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 504075,
+     "sort": 275
+    },
+    {
+     "id": "c2-conectados-076",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504076,
+     "sort": 276
+    },
+    {
+     "id": "c2-conectados-077",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504077,
+     "sort": 277
+    },
+    {
+     "id": "c2-conectados-078",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 504078,
+     "sort": 278
+    },
+    {
+     "id": "c2-conectados-079",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 504079,
+     "sort": 279
+    },
+    {
+     "id": "c2-conectados-080",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 504080,
+     "sort": 280
+    },
+    {
+     "id": "c2-conectados-081",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 504081,
+     "sort": 281
+    },
+    {
+     "id": "c2-conectados-082",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 504082,
+     "sort": 282
+    },
+    {
+     "id": "c2-conectados-083",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 504083,
+     "sort": 283
+    },
+    {
+     "id": "c2-conectados-084",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 504084,
+     "sort": 284
+    },
+    {
+     "id": "c2-conectados-085",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504085,
+     "sort": 285
+    },
+    {
+     "id": "c2-conectados-086",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 504086,
+     "sort": 286
+    },
+    {
+     "id": "c2-conectados-087",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 504087,
+     "sort": 287
+    },
+    {
+     "id": "c2-conectados-088",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 504088,
+     "sort": 288
+    },
+    {
+     "id": "c2-conectados-089",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 504089,
+     "sort": 289
+    },
+    {
+     "id": "c2-conectados-090",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 504090,
+     "sort": 290
+    },
+    {
+     "id": "c2-conectados-091",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 504091,
+     "sort": 291
+    },
+    {
+     "id": "c2-conectados-092",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 504092,
+     "sort": 292
+    },
+    {
+     "id": "c2-conectados-093",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 504093,
+     "sort": 293
+    },
+    {
+     "id": "c2-conectados-094",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 504094,
+     "sort": 294
+    },
+    {
+     "id": "c2-conectados-095",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 504095,
+     "sort": 295
+    },
+    {
+     "id": "c2-conectados-096",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 504096,
+     "sort": 296
+    },
+    {
+     "id": "c2-conectados-097",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 504097,
+     "sort": 297
+    },
+    {
+     "id": "c2-conectados-098",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 504098,
+     "sort": 298
+    },
+    {
+     "id": "c2-conectados-099",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 504099,
+     "sort": 299
+    },
+    {
+     "id": "c2-conectados-100",
+     "type": "conectados",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 504100,
+     "sort": 300
+    },
+    {
+     "id": "c2-puentes-023",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 505023,
+     "sort": 223
+    },
+    {
+     "id": "c2-puentes-024",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 505024,
+     "sort": 224
+    },
+    {
+     "id": "c2-puentes-025",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 505025,
+     "sort": 225
+    },
+    {
+     "id": "c2-puentes-026",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 505026,
+     "sort": 226
+    },
+    {
+     "id": "c2-puentes-027",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505027,
+     "sort": 227
+    },
+    {
+     "id": "c2-puentes-028",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505028,
+     "sort": 228
+    },
+    {
+     "id": "c2-puentes-029",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505029,
+     "sort": 229
+    },
+    {
+     "id": "c2-puentes-030",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 505030,
+     "sort": 230
+    },
+    {
+     "id": "c2-puentes-031",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505031,
+     "sort": 231
+    },
+    {
+     "id": "c2-puentes-032",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505032,
+     "sort": 232
+    },
+    {
+     "id": "c2-puentes-033",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505033,
+     "sort": 233
+    },
+    {
+     "id": "c2-puentes-034",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505034,
+     "sort": 234
+    },
+    {
+     "id": "c2-puentes-035",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 505035,
+     "sort": 235
+    },
+    {
+     "id": "c2-puentes-036",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505036,
+     "sort": 236
+    },
+    {
+     "id": "c2-puentes-037",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505037,
+     "sort": 237
+    },
+    {
+     "id": "c2-puentes-038",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505038,
+     "sort": 238
+    },
+    {
+     "id": "c2-puentes-039",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505039,
+     "sort": 239
+    },
+    {
+     "id": "c2-puentes-040",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 505040,
+     "sort": 240
+    },
+    {
+     "id": "c2-puentes-041",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505041,
+     "sort": 241
+    },
+    {
+     "id": "c2-puentes-042",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505042,
+     "sort": 242
+    },
+    {
+     "id": "c2-puentes-043",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505043,
+     "sort": 243
+    },
+    {
+     "id": "c2-puentes-044",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505044,
+     "sort": 244
+    },
+    {
+     "id": "c2-puentes-045",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 505045,
+     "sort": 245
+    },
+    {
+     "id": "c2-puentes-046",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505046,
+     "sort": 246
+    },
+    {
+     "id": "c2-puentes-047",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505047,
+     "sort": 247
+    },
+    {
+     "id": "c2-puentes-048",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505048,
+     "sort": 248
+    },
+    {
+     "id": "c2-puentes-049",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505049,
+     "sort": 249
+    },
+    {
+     "id": "c2-puentes-050",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 505050,
+     "sort": 250
+    },
+    {
+     "id": "c2-puentes-051",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505051,
+     "sort": 251
+    },
+    {
+     "id": "c2-puentes-052",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505052,
+     "sort": 252
+    },
+    {
+     "id": "c2-puentes-053",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505053,
+     "sort": 253
+    },
+    {
+     "id": "c2-puentes-054",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505054,
+     "sort": 254
+    },
+    {
+     "id": "c2-puentes-055",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 505055,
+     "sort": 255
+    },
+    {
+     "id": "c2-puentes-056",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505056,
+     "sort": 256
+    },
+    {
+     "id": "c2-puentes-057",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505057,
+     "sort": 257
+    },
+    {
+     "id": "c2-puentes-058",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505058,
+     "sort": 258
+    },
+    {
+     "id": "c2-puentes-059",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505059,
+     "sort": 259
+    },
+    {
+     "id": "c2-puentes-060",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 505060,
+     "sort": 260
+    },
+    {
+     "id": "c2-puentes-061",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505061,
+     "sort": 261
+    },
+    {
+     "id": "c2-puentes-062",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505062,
+     "sort": 262
+    },
+    {
+     "id": "c2-puentes-063",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505063,
+     "sort": 263
+    },
+    {
+     "id": "c2-puentes-064",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505064,
+     "sort": 264
+    },
+    {
+     "id": "c2-puentes-065",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505065,
+     "sort": 265
+    },
+    {
+     "id": "c2-puentes-066",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505066,
+     "sort": 266
+    },
+    {
+     "id": "c2-puentes-067",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505067,
+     "sort": 267
+    },
+    {
+     "id": "c2-puentes-068",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505068,
+     "sort": 268
+    },
+    {
+     "id": "c2-puentes-069",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505069,
+     "sort": 269
+    },
+    {
+     "id": "c2-puentes-070",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 505070,
+     "sort": 270
+    },
+    {
+     "id": "c2-puentes-071",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505071,
+     "sort": 271
+    },
+    {
+     "id": "c2-puentes-072",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505072,
+     "sort": 272
+    },
+    {
+     "id": "c2-puentes-073",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505073,
+     "sort": 273
+    },
+    {
+     "id": "c2-puentes-074",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505074,
+     "sort": 274
+    },
+    {
+     "id": "c2-puentes-075",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 505075,
+     "sort": 275
+    },
+    {
+     "id": "c2-puentes-076",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505076,
+     "sort": 276
+    },
+    {
+     "id": "c2-puentes-077",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505077,
+     "sort": 277
+    },
+    {
+     "id": "c2-puentes-078",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 505078,
+     "sort": 278
+    },
+    {
+     "id": "c2-puentes-079",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 505079,
+     "sort": 279
+    },
+    {
+     "id": "c2-puentes-080",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 505080,
+     "sort": 280
+    },
+    {
+     "id": "c2-puentes-081",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 505081,
+     "sort": 281
+    },
+    {
+     "id": "c2-puentes-082",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 505082,
+     "sort": 282
+    },
+    {
+     "id": "c2-puentes-083",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 505083,
+     "sort": 283
+    },
+    {
+     "id": "c2-puentes-084",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 505084,
+     "sort": 284
+    },
+    {
+     "id": "c2-puentes-085",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505085,
+     "sort": 285
+    },
+    {
+     "id": "c2-puentes-086",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 505086,
+     "sort": 286
+    },
+    {
+     "id": "c2-puentes-087",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 505087,
+     "sort": 287
+    },
+    {
+     "id": "c2-puentes-088",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 505088,
+     "sort": 288
+    },
+    {
+     "id": "c2-puentes-089",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 505089,
+     "sort": 289
+    },
+    {
+     "id": "c2-puentes-090",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 505090,
+     "sort": 290
+    },
+    {
+     "id": "c2-puentes-091",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 505091,
+     "sort": 291
+    },
+    {
+     "id": "c2-puentes-092",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 505092,
+     "sort": 292
+    },
+    {
+     "id": "c2-puentes-093",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 505093,
+     "sort": 293
+    },
+    {
+     "id": "c2-puentes-094",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 505094,
+     "sort": 294
+    },
+    {
+     "id": "c2-puentes-095",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 505095,
+     "sort": 295
+    },
+    {
+     "id": "c2-puentes-096",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 505096,
+     "sort": 296
+    },
+    {
+     "id": "c2-puentes-097",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 505097,
+     "sort": 297
+    },
+    {
+     "id": "c2-puentes-098",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 505098,
+     "sort": 298
+    },
+    {
+     "id": "c2-puentes-099",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 505099,
+     "sort": 299
+    },
+    {
+     "id": "c2-puentes-100",
+     "type": "puentes",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 505100,
+     "sort": 300
+    },
+    {
+     "id": "c2-flechas-023",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 506023,
+     "sort": 223
+    },
+    {
+     "id": "c2-flechas-024",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 506024,
+     "sort": 224
+    },
+    {
+     "id": "c2-flechas-025",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 506025,
+     "sort": 225
+    },
+    {
+     "id": "c2-flechas-026",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 506026,
+     "sort": 226
+    },
+    {
+     "id": "c2-flechas-027",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506027,
+     "sort": 227
+    },
+    {
+     "id": "c2-flechas-028",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506028,
+     "sort": 228
+    },
+    {
+     "id": "c2-flechas-029",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506029,
+     "sort": 229
+    },
+    {
+     "id": "c2-flechas-030",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 506030,
+     "sort": 230
+    },
+    {
+     "id": "c2-flechas-031",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506031,
+     "sort": 231
+    },
+    {
+     "id": "c2-flechas-032",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506032,
+     "sort": 232
+    },
+    {
+     "id": "c2-flechas-033",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506033,
+     "sort": 233
+    },
+    {
+     "id": "c2-flechas-034",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506034,
+     "sort": 234
+    },
+    {
+     "id": "c2-flechas-035",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 506035,
+     "sort": 235
+    },
+    {
+     "id": "c2-flechas-036",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506036,
+     "sort": 236
+    },
+    {
+     "id": "c2-flechas-037",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506037,
+     "sort": 237
+    },
+    {
+     "id": "c2-flechas-038",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506038,
+     "sort": 238
+    },
+    {
+     "id": "c2-flechas-039",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506039,
+     "sort": 239
+    },
+    {
+     "id": "c2-flechas-040",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 506040,
+     "sort": 240
+    },
+    {
+     "id": "c2-flechas-041",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506041,
+     "sort": 241
+    },
+    {
+     "id": "c2-flechas-042",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506042,
+     "sort": 242
+    },
+    {
+     "id": "c2-flechas-043",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506043,
+     "sort": 243
+    },
+    {
+     "id": "c2-flechas-044",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506044,
+     "sort": 244
+    },
+    {
+     "id": "c2-flechas-045",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 506045,
+     "sort": 245
+    },
+    {
+     "id": "c2-flechas-046",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506046,
+     "sort": 246
+    },
+    {
+     "id": "c2-flechas-047",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506047,
+     "sort": 247
+    },
+    {
+     "id": "c2-flechas-048",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506048,
+     "sort": 248
+    },
+    {
+     "id": "c2-flechas-049",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506049,
+     "sort": 249
+    },
+    {
+     "id": "c2-flechas-050",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 506050,
+     "sort": 250
+    },
+    {
+     "id": "c2-flechas-051",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506051,
+     "sort": 251
+    },
+    {
+     "id": "c2-flechas-052",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506052,
+     "sort": 252
+    },
+    {
+     "id": "c2-flechas-053",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506053,
+     "sort": 253
+    },
+    {
+     "id": "c2-flechas-054",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506054,
+     "sort": 254
+    },
+    {
+     "id": "c2-flechas-055",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 506055,
+     "sort": 255
+    },
+    {
+     "id": "c2-flechas-056",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506056,
+     "sort": 256
+    },
+    {
+     "id": "c2-flechas-057",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506057,
+     "sort": 257
+    },
+    {
+     "id": "c2-flechas-058",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506058,
+     "sort": 258
+    },
+    {
+     "id": "c2-flechas-059",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506059,
+     "sort": 259
+    },
+    {
+     "id": "c2-flechas-060",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 506060,
+     "sort": 260
+    },
+    {
+     "id": "c2-flechas-061",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506061,
+     "sort": 261
+    },
+    {
+     "id": "c2-flechas-062",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506062,
+     "sort": 262
+    },
+    {
+     "id": "c2-flechas-063",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506063,
+     "sort": 263
+    },
+    {
+     "id": "c2-flechas-064",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506064,
+     "sort": 264
+    },
+    {
+     "id": "c2-flechas-065",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506065,
+     "sort": 265
+    },
+    {
+     "id": "c2-flechas-066",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506066,
+     "sort": 266
+    },
+    {
+     "id": "c2-flechas-067",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506067,
+     "sort": 267
+    },
+    {
+     "id": "c2-flechas-068",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506068,
+     "sort": 268
+    },
+    {
+     "id": "c2-flechas-069",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506069,
+     "sort": 269
+    },
+    {
+     "id": "c2-flechas-070",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 506070,
+     "sort": 270
+    },
+    {
+     "id": "c2-flechas-071",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506071,
+     "sort": 271
+    },
+    {
+     "id": "c2-flechas-072",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506072,
+     "sort": 272
+    },
+    {
+     "id": "c2-flechas-073",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506073,
+     "sort": 273
+    },
+    {
+     "id": "c2-flechas-074",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506074,
+     "sort": 274
+    },
+    {
+     "id": "c2-flechas-075",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 506075,
+     "sort": 275
+    },
+    {
+     "id": "c2-flechas-076",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506076,
+     "sort": 276
+    },
+    {
+     "id": "c2-flechas-077",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506077,
+     "sort": 277
+    },
+    {
+     "id": "c2-flechas-078",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 506078,
+     "sort": 278
+    },
+    {
+     "id": "c2-flechas-079",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 506079,
+     "sort": 279
+    },
+    {
+     "id": "c2-flechas-080",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 506080,
+     "sort": 280
+    },
+    {
+     "id": "c2-flechas-081",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 506081,
+     "sort": 281
+    },
+    {
+     "id": "c2-flechas-082",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 506082,
+     "sort": 282
+    },
+    {
+     "id": "c2-flechas-083",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 506083,
+     "sort": 283
+    },
+    {
+     "id": "c2-flechas-084",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 506084,
+     "sort": 284
+    },
+    {
+     "id": "c2-flechas-085",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506085,
+     "sort": 285
+    },
+    {
+     "id": "c2-flechas-086",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 506086,
+     "sort": 286
+    },
+    {
+     "id": "c2-flechas-087",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 506087,
+     "sort": 287
+    },
+    {
+     "id": "c2-flechas-088",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 506088,
+     "sort": 288
+    },
+    {
+     "id": "c2-flechas-089",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 506089,
+     "sort": 289
+    },
+    {
+     "id": "c2-flechas-090",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 506090,
+     "sort": 290
+    },
+    {
+     "id": "c2-flechas-091",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 506091,
+     "sort": 291
+    },
+    {
+     "id": "c2-flechas-092",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 506092,
+     "sort": 292
+    },
+    {
+     "id": "c2-flechas-093",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 506093,
+     "sort": 293
+    },
+    {
+     "id": "c2-flechas-094",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 506094,
+     "sort": 294
+    },
+    {
+     "id": "c2-flechas-095",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 506095,
+     "sort": 295
+    },
+    {
+     "id": "c2-flechas-096",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 506096,
+     "sort": 296
+    },
+    {
+     "id": "c2-flechas-097",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 506097,
+     "sort": 297
+    },
+    {
+     "id": "c2-flechas-098",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 506098,
+     "sort": 298
+    },
+    {
+     "id": "c2-flechas-099",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 506099,
+     "sort": 299
+    },
+    {
+     "id": "c2-flechas-100",
+     "type": "flechas",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 506100,
+     "sort": 300
+    },
+    {
+     "id": "c2-diana-023",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 507023,
+     "sort": 223
+    },
+    {
+     "id": "c2-diana-024",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 507024,
+     "sort": 224
+    },
+    {
+     "id": "c2-diana-025",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 507025,
+     "sort": 225
+    },
+    {
+     "id": "c2-diana-026",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 507026,
+     "sort": 226
+    },
+    {
+     "id": "c2-diana-027",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507027,
+     "sort": 227
+    },
+    {
+     "id": "c2-diana-028",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507028,
+     "sort": 228
+    },
+    {
+     "id": "c2-diana-029",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507029,
+     "sort": 229
+    },
+    {
+     "id": "c2-diana-030",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 507030,
+     "sort": 230
+    },
+    {
+     "id": "c2-diana-031",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507031,
+     "sort": 231
+    },
+    {
+     "id": "c2-diana-032",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507032,
+     "sort": 232
+    },
+    {
+     "id": "c2-diana-033",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507033,
+     "sort": 233
+    },
+    {
+     "id": "c2-diana-034",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507034,
+     "sort": 234
+    },
+    {
+     "id": "c2-diana-035",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 507035,
+     "sort": 235
+    },
+    {
+     "id": "c2-diana-036",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507036,
+     "sort": 236
+    },
+    {
+     "id": "c2-diana-037",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507037,
+     "sort": 237
+    },
+    {
+     "id": "c2-diana-038",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507038,
+     "sort": 238
+    },
+    {
+     "id": "c2-diana-039",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507039,
+     "sort": 239
+    },
+    {
+     "id": "c2-diana-040",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 507040,
+     "sort": 240
+    },
+    {
+     "id": "c2-diana-041",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507041,
+     "sort": 241
+    },
+    {
+     "id": "c2-diana-042",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507042,
+     "sort": 242
+    },
+    {
+     "id": "c2-diana-043",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507043,
+     "sort": 243
+    },
+    {
+     "id": "c2-diana-044",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507044,
+     "sort": 244
+    },
+    {
+     "id": "c2-diana-045",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 507045,
+     "sort": 245
+    },
+    {
+     "id": "c2-diana-046",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507046,
+     "sort": 246
+    },
+    {
+     "id": "c2-diana-047",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507047,
+     "sort": 247
+    },
+    {
+     "id": "c2-diana-048",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507048,
+     "sort": 248
+    },
+    {
+     "id": "c2-diana-049",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507049,
+     "sort": 249
+    },
+    {
+     "id": "c2-diana-050",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 507050,
+     "sort": 250
+    },
+    {
+     "id": "c2-diana-051",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507051,
+     "sort": 251
+    },
+    {
+     "id": "c2-diana-052",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507052,
+     "sort": 252
+    },
+    {
+     "id": "c2-diana-053",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507053,
+     "sort": 253
+    },
+    {
+     "id": "c2-diana-054",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507054,
+     "sort": 254
+    },
+    {
+     "id": "c2-diana-055",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 507055,
+     "sort": 255
+    },
+    {
+     "id": "c2-diana-056",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507056,
+     "sort": 256
+    },
+    {
+     "id": "c2-diana-057",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507057,
+     "sort": 257
+    },
+    {
+     "id": "c2-diana-058",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507058,
+     "sort": 258
+    },
+    {
+     "id": "c2-diana-059",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507059,
+     "sort": 259
+    },
+    {
+     "id": "c2-diana-060",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 507060,
+     "sort": 260
+    },
+    {
+     "id": "c2-diana-061",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507061,
+     "sort": 261
+    },
+    {
+     "id": "c2-diana-062",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507062,
+     "sort": 262
+    },
+    {
+     "id": "c2-diana-063",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507063,
+     "sort": 263
+    },
+    {
+     "id": "c2-diana-064",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507064,
+     "sort": 264
+    },
+    {
+     "id": "c2-diana-065",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507065,
+     "sort": 265
+    },
+    {
+     "id": "c2-diana-066",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507066,
+     "sort": 266
+    },
+    {
+     "id": "c2-diana-067",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507067,
+     "sort": 267
+    },
+    {
+     "id": "c2-diana-068",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507068,
+     "sort": 268
+    },
+    {
+     "id": "c2-diana-069",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507069,
+     "sort": 269
+    },
+    {
+     "id": "c2-diana-070",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 507070,
+     "sort": 270
+    },
+    {
+     "id": "c2-diana-071",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507071,
+     "sort": 271
+    },
+    {
+     "id": "c2-diana-072",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507072,
+     "sort": 272
+    },
+    {
+     "id": "c2-diana-073",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507073,
+     "sort": 273
+    },
+    {
+     "id": "c2-diana-074",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507074,
+     "sort": 274
+    },
+    {
+     "id": "c2-diana-075",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 507075,
+     "sort": 275
+    },
+    {
+     "id": "c2-diana-076",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507076,
+     "sort": 276
+    },
+    {
+     "id": "c2-diana-077",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507077,
+     "sort": 277
+    },
+    {
+     "id": "c2-diana-078",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 507078,
+     "sort": 278
+    },
+    {
+     "id": "c2-diana-079",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 507079,
+     "sort": 279
+    },
+    {
+     "id": "c2-diana-080",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 507080,
+     "sort": 280
+    },
+    {
+     "id": "c2-diana-081",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 507081,
+     "sort": 281
+    },
+    {
+     "id": "c2-diana-082",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 507082,
+     "sort": 282
+    },
+    {
+     "id": "c2-diana-083",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 507083,
+     "sort": 283
+    },
+    {
+     "id": "c2-diana-084",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 507084,
+     "sort": 284
+    },
+    {
+     "id": "c2-diana-085",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507085,
+     "sort": 285
+    },
+    {
+     "id": "c2-diana-086",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 507086,
+     "sort": 286
+    },
+    {
+     "id": "c2-diana-087",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 507087,
+     "sort": 287
+    },
+    {
+     "id": "c2-diana-088",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 507088,
+     "sort": 288
+    },
+    {
+     "id": "c2-diana-089",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 507089,
+     "sort": 289
+    },
+    {
+     "id": "c2-diana-090",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 507090,
+     "sort": 290
+    },
+    {
+     "id": "c2-diana-091",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 507091,
+     "sort": 291
+    },
+    {
+     "id": "c2-diana-092",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 507092,
+     "sort": 292
+    },
+    {
+     "id": "c2-diana-093",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 507093,
+     "sort": 293
+    },
+    {
+     "id": "c2-diana-094",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 507094,
+     "sort": 294
+    },
+    {
+     "id": "c2-diana-095",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 507095,
+     "sort": 295
+    },
+    {
+     "id": "c2-diana-096",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 507096,
+     "sort": 296
+    },
+    {
+     "id": "c2-diana-097",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 507097,
+     "sort": 297
+    },
+    {
+     "id": "c2-diana-098",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 507098,
+     "sort": 298
+    },
+    {
+     "id": "c2-diana-099",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 507099,
+     "sort": 299
+    },
+    {
+     "id": "c2-diana-100",
+     "type": "diana",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 507100,
+     "sort": 300
+    },
+    {
+     "id": "c2-espejo-023",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 508023,
+     "sort": 223
+    },
+    {
+     "id": "c2-espejo-024",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 508024,
+     "sort": 224
+    },
+    {
+     "id": "c2-espejo-025",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 12,
+     "seed": 508025,
+     "sort": 225
+    },
+    {
+     "id": "c2-espejo-026",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 508026,
+     "sort": 226
+    },
+    {
+     "id": "c2-espejo-027",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508027,
+     "sort": 227
+    },
+    {
+     "id": "c2-espejo-028",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508028,
+     "sort": 228
+    },
+    {
+     "id": "c2-espejo-029",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508029,
+     "sort": 229
+    },
+    {
+     "id": "c2-espejo-030",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 508030,
+     "sort": 230
+    },
+    {
+     "id": "c2-espejo-031",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508031,
+     "sort": 231
+    },
+    {
+     "id": "c2-espejo-032",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508032,
+     "sort": 232
+    },
+    {
+     "id": "c2-espejo-033",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508033,
+     "sort": 233
+    },
+    {
+     "id": "c2-espejo-034",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508034,
+     "sort": 234
+    },
+    {
+     "id": "c2-espejo-035",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 508035,
+     "sort": 235
+    },
+    {
+     "id": "c2-espejo-036",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508036,
+     "sort": 236
+    },
+    {
+     "id": "c2-espejo-037",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508037,
+     "sort": 237
+    },
+    {
+     "id": "c2-espejo-038",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508038,
+     "sort": 238
+    },
+    {
+     "id": "c2-espejo-039",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508039,
+     "sort": 239
+    },
+    {
+     "id": "c2-espejo-040",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 508040,
+     "sort": 240
+    },
+    {
+     "id": "c2-espejo-041",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508041,
+     "sort": 241
+    },
+    {
+     "id": "c2-espejo-042",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508042,
+     "sort": 242
+    },
+    {
+     "id": "c2-espejo-043",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508043,
+     "sort": 243
+    },
+    {
+     "id": "c2-espejo-044",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508044,
+     "sort": 244
+    },
+    {
+     "id": "c2-espejo-045",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 508045,
+     "sort": 245
+    },
+    {
+     "id": "c2-espejo-046",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508046,
+     "sort": 246
+    },
+    {
+     "id": "c2-espejo-047",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508047,
+     "sort": 247
+    },
+    {
+     "id": "c2-espejo-048",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508048,
+     "sort": 248
+    },
+    {
+     "id": "c2-espejo-049",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508049,
+     "sort": 249
+    },
+    {
+     "id": "c2-espejo-050",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 508050,
+     "sort": 250
+    },
+    {
+     "id": "c2-espejo-051",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508051,
+     "sort": 251
+    },
+    {
+     "id": "c2-espejo-052",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508052,
+     "sort": 252
+    },
+    {
+     "id": "c2-espejo-053",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508053,
+     "sort": 253
+    },
+    {
+     "id": "c2-espejo-054",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508054,
+     "sort": 254
+    },
+    {
+     "id": "c2-espejo-055",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 508055,
+     "sort": 255
+    },
+    {
+     "id": "c2-espejo-056",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508056,
+     "sort": 256
+    },
+    {
+     "id": "c2-espejo-057",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508057,
+     "sort": 257
+    },
+    {
+     "id": "c2-espejo-058",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508058,
+     "sort": 258
+    },
+    {
+     "id": "c2-espejo-059",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508059,
+     "sort": 259
+    },
+    {
+     "id": "c2-espejo-060",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 508060,
+     "sort": 260
+    },
+    {
+     "id": "c2-espejo-061",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508061,
+     "sort": 261
+    },
+    {
+     "id": "c2-espejo-062",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508062,
+     "sort": 262
+    },
+    {
+     "id": "c2-espejo-063",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508063,
+     "sort": 263
+    },
+    {
+     "id": "c2-espejo-064",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508064,
+     "sort": 264
+    },
+    {
+     "id": "c2-espejo-065",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508065,
+     "sort": 265
+    },
+    {
+     "id": "c2-espejo-066",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508066,
+     "sort": 266
+    },
+    {
+     "id": "c2-espejo-067",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508067,
+     "sort": 267
+    },
+    {
+     "id": "c2-espejo-068",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508068,
+     "sort": 268
+    },
+    {
+     "id": "c2-espejo-069",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508069,
+     "sort": 269
+    },
+    {
+     "id": "c2-espejo-070",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 508070,
+     "sort": 270
+    },
+    {
+     "id": "c2-espejo-071",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508071,
+     "sort": 271
+    },
+    {
+     "id": "c2-espejo-072",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508072,
+     "sort": 272
+    },
+    {
+     "id": "c2-espejo-073",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508073,
+     "sort": 273
+    },
+    {
+     "id": "c2-espejo-074",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508074,
+     "sort": 274
+    },
+    {
+     "id": "c2-espejo-075",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 508075,
+     "sort": 275
+    },
+    {
+     "id": "c2-espejo-076",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508076,
+     "sort": 276
+    },
+    {
+     "id": "c2-espejo-077",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508077,
+     "sort": 277
+    },
+    {
+     "id": "c2-espejo-078",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 508078,
+     "sort": 278
+    },
+    {
+     "id": "c2-espejo-079",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 508079,
+     "sort": 279
+    },
+    {
+     "id": "c2-espejo-080",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 508080,
+     "sort": 280
+    },
+    {
+     "id": "c2-espejo-081",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 508081,
+     "sort": 281
+    },
+    {
+     "id": "c2-espejo-082",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 508082,
+     "sort": 282
+    },
+    {
+     "id": "c2-espejo-083",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 508083,
+     "sort": 283
+    },
+    {
+     "id": "c2-espejo-084",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 508084,
+     "sort": 284
+    },
+    {
+     "id": "c2-espejo-085",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508085,
+     "sort": 285
+    },
+    {
+     "id": "c2-espejo-086",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 508086,
+     "sort": 286
+    },
+    {
+     "id": "c2-espejo-087",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 508087,
+     "sort": 287
+    },
+    {
+     "id": "c2-espejo-088",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 508088,
+     "sort": 288
+    },
+    {
+     "id": "c2-espejo-089",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 508089,
+     "sort": 289
+    },
+    {
+     "id": "c2-espejo-090",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 508090,
+     "sort": 290
+    },
+    {
+     "id": "c2-espejo-091",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 508091,
+     "sort": 291
+    },
+    {
+     "id": "c2-espejo-092",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 508092,
+     "sort": 292
+    },
+    {
+     "id": "c2-espejo-093",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 508093,
+     "sort": 293
+    },
+    {
+     "id": "c2-espejo-094",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 508094,
+     "sort": 294
+    },
+    {
+     "id": "c2-espejo-095",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 508095,
+     "sort": 295
+    },
+    {
+     "id": "c2-espejo-096",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 508096,
+     "sort": 296
+    },
+    {
+     "id": "c2-espejo-097",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 508097,
+     "sort": 297
+    },
+    {
+     "id": "c2-espejo-098",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 508098,
+     "sort": 298
+    },
+    {
+     "id": "c2-espejo-099",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 508099,
+     "sort": 299
+    },
+    {
+     "id": "c2-espejo-100",
+     "type": "espejo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 508100,
+     "sort": 300
+    },
+    {
+     "id": "c2-cubo-021",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509021,
+     "sort": 221
+    },
+    {
+     "id": "c2-cubo-022",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509022,
+     "sort": 222
+    },
+    {
+     "id": "c2-cubo-023",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509023,
+     "sort": 223
+    },
+    {
+     "id": "c2-cubo-024",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509024,
+     "sort": 224
+    },
+    {
+     "id": "c2-cubo-025",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 509025,
+     "sort": 225
+    },
+    {
+     "id": "c2-cubo-026",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 509026,
+     "sort": 226
+    },
+    {
+     "id": "c2-cubo-027",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 509027,
+     "sort": 227
+    },
+    {
+     "id": "c2-cubo-028",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 509028,
+     "sort": 228
+    },
+    {
+     "id": "c2-cubo-029",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 509029,
+     "sort": 229
+    },
+    {
+     "id": "c2-cubo-030",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 509030,
+     "sort": 230
+    },
+    {
+     "id": "c2-cubo-031",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509031,
+     "sort": 231
+    },
+    {
+     "id": "c2-cubo-032",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509032,
+     "sort": 232
+    },
+    {
+     "id": "c2-cubo-033",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509033,
+     "sort": 233
+    },
+    {
+     "id": "c2-cubo-034",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509034,
+     "sort": 234
+    },
+    {
+     "id": "c2-cubo-035",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 509035,
+     "sort": 235
+    },
+    {
+     "id": "c2-cubo-036",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509036,
+     "sort": 236
+    },
+    {
+     "id": "c2-cubo-037",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509037,
+     "sort": 237
+    },
+    {
+     "id": "c2-cubo-038",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509038,
+     "sort": 238
+    },
+    {
+     "id": "c2-cubo-039",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509039,
+     "sort": 239
+    },
+    {
+     "id": "c2-cubo-040",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 509040,
+     "sort": 240
+    },
+    {
+     "id": "c2-cubo-041",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509041,
+     "sort": 241
+    },
+    {
+     "id": "c2-cubo-042",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509042,
+     "sort": 242
+    },
+    {
+     "id": "c2-cubo-043",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509043,
+     "sort": 243
+    },
+    {
+     "id": "c2-cubo-044",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509044,
+     "sort": 244
+    },
+    {
+     "id": "c2-cubo-045",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509045,
+     "sort": 245
+    },
+    {
+     "id": "c2-cubo-046",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 509046,
+     "sort": 246
+    },
+    {
+     "id": "c2-cubo-047",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 509047,
+     "sort": 247
+    },
+    {
+     "id": "c2-cubo-048",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 509048,
+     "sort": 248
+    },
+    {
+     "id": "c2-cubo-049",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 509049,
+     "sort": 249
+    },
+    {
+     "id": "c2-cubo-050",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 509050,
+     "sort": 250
+    },
+    {
+     "id": "c2-cubo-051",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509051,
+     "sort": 251
+    },
+    {
+     "id": "c2-cubo-052",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509052,
+     "sort": 252
+    },
+    {
+     "id": "c2-cubo-053",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509053,
+     "sort": 253
+    },
+    {
+     "id": "c2-cubo-054",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509054,
+     "sort": 254
+    },
+    {
+     "id": "c2-cubo-055",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 509055,
+     "sort": 255
+    },
+    {
+     "id": "c2-cubo-056",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509056,
+     "sort": 256
+    },
+    {
+     "id": "c2-cubo-057",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509057,
+     "sort": 257
+    },
+    {
+     "id": "c2-cubo-058",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509058,
+     "sort": 258
+    },
+    {
+     "id": "c2-cubo-059",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509059,
+     "sort": 259
+    },
+    {
+     "id": "c2-cubo-060",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 509060,
+     "sort": 260
+    },
+    {
+     "id": "c2-cubo-061",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509061,
+     "sort": 261
+    },
+    {
+     "id": "c2-cubo-062",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509062,
+     "sort": 262
+    },
+    {
+     "id": "c2-cubo-063",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509063,
+     "sort": 263
+    },
+    {
+     "id": "c2-cubo-064",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509064,
+     "sort": 264
+    },
+    {
+     "id": "c2-cubo-065",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509065,
+     "sort": 265
+    },
+    {
+     "id": "c2-cubo-066",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509066,
+     "sort": 266
+    },
+    {
+     "id": "c2-cubo-067",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509067,
+     "sort": 267
+    },
+    {
+     "id": "c2-cubo-068",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509068,
+     "sort": 268
+    },
+    {
+     "id": "c2-cubo-069",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509069,
+     "sort": 269
+    },
+    {
+     "id": "c2-cubo-070",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 509070,
+     "sort": 270
+    },
+    {
+     "id": "c2-cubo-071",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509071,
+     "sort": 271
+    },
+    {
+     "id": "c2-cubo-072",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509072,
+     "sort": 272
+    },
+    {
+     "id": "c2-cubo-073",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509073,
+     "sort": 273
+    },
+    {
+     "id": "c2-cubo-074",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509074,
+     "sort": 274
+    },
+    {
+     "id": "c2-cubo-075",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 509075,
+     "sort": 275
+    },
+    {
+     "id": "c2-cubo-076",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509076,
+     "sort": 276
+    },
+    {
+     "id": "c2-cubo-077",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509077,
+     "sort": 277
+    },
+    {
+     "id": "c2-cubo-078",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509078,
+     "sort": 278
+    },
+    {
+     "id": "c2-cubo-079",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509079,
+     "sort": 279
+    },
+    {
+     "id": "c2-cubo-080",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 509080,
+     "sort": 280
+    },
+    {
+     "id": "c2-cubo-081",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509081,
+     "sort": 281
+    },
+    {
+     "id": "c2-cubo-082",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509082,
+     "sort": 282
+    },
+    {
+     "id": "c2-cubo-083",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 509083,
+     "sort": 283
+    },
+    {
+     "id": "c2-cubo-084",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 509084,
+     "sort": 284
+    },
+    {
+     "id": "c2-cubo-085",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509085,
+     "sort": 285
+    },
+    {
+     "id": "c2-cubo-086",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 509086,
+     "sort": 286
+    },
+    {
+     "id": "c2-cubo-087",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 509087,
+     "sort": 287
+    },
+    {
+     "id": "c2-cubo-088",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 509088,
+     "sort": 288
+    },
+    {
+     "id": "c2-cubo-089",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 509089,
+     "sort": 289
+    },
+    {
+     "id": "c2-cubo-090",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 509090,
+     "sort": 290
+    },
+    {
+     "id": "c2-cubo-091",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 509091,
+     "sort": 291
+    },
+    {
+     "id": "c2-cubo-092",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 509092,
+     "sort": 292
+    },
+    {
+     "id": "c2-cubo-093",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 509093,
+     "sort": 293
+    },
+    {
+     "id": "c2-cubo-094",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 509094,
+     "sort": 294
+    },
+    {
+     "id": "c2-cubo-095",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 509095,
+     "sort": 295
+    },
+    {
+     "id": "c2-cubo-096",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 509096,
+     "sort": 296
+    },
+    {
+     "id": "c2-cubo-097",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 509097,
+     "sort": 297
+    },
+    {
+     "id": "c2-cubo-098",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 509098,
+     "sort": 298
+    },
+    {
+     "id": "c2-cubo-099",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 509099,
+     "sort": 299
+    },
+    {
+     "id": "c2-cubo-100",
+     "type": "cubo",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 509100,
+     "sort": 300
+    },
+    {
+     "id": "c2-abecedario-021",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510021,
+     "sort": 221
+    },
+    {
+     "id": "c2-abecedario-022",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510022,
+     "sort": 222
+    },
+    {
+     "id": "c2-abecedario-023",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510023,
+     "sort": 223
+    },
+    {
+     "id": "c2-abecedario-024",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510024,
+     "sort": 224
+    },
+    {
+     "id": "c2-abecedario-025",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 510025,
+     "sort": 225
+    },
+    {
+     "id": "c2-abecedario-026",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 510026,
+     "sort": 226
+    },
+    {
+     "id": "c2-abecedario-027",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 510027,
+     "sort": 227
+    },
+    {
+     "id": "c2-abecedario-028",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 510028,
+     "sort": 228
+    },
+    {
+     "id": "c2-abecedario-029",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 510029,
+     "sort": 229
+    },
+    {
+     "id": "c2-abecedario-030",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 13,
+     "seed": 510030,
+     "sort": 230
+    },
+    {
+     "id": "c2-abecedario-031",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510031,
+     "sort": 231
+    },
+    {
+     "id": "c2-abecedario-032",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510032,
+     "sort": 232
+    },
+    {
+     "id": "c2-abecedario-033",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510033,
+     "sort": 233
+    },
+    {
+     "id": "c2-abecedario-034",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510034,
+     "sort": 234
+    },
+    {
+     "id": "c2-abecedario-035",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 14,
+     "seed": 510035,
+     "sort": 235
+    },
+    {
+     "id": "c2-abecedario-036",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510036,
+     "sort": 236
+    },
+    {
+     "id": "c2-abecedario-037",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510037,
+     "sort": 237
+    },
+    {
+     "id": "c2-abecedario-038",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510038,
+     "sort": 238
+    },
+    {
+     "id": "c2-abecedario-039",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510039,
+     "sort": 239
+    },
+    {
+     "id": "c2-abecedario-040",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 15,
+     "seed": 510040,
+     "sort": 240
+    },
+    {
+     "id": "c2-abecedario-041",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510041,
+     "sort": 241
+    },
+    {
+     "id": "c2-abecedario-042",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510042,
+     "sort": 242
+    },
+    {
+     "id": "c2-abecedario-043",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510043,
+     "sort": 243
+    },
+    {
+     "id": "c2-abecedario-044",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510044,
+     "sort": 244
+    },
+    {
+     "id": "c2-abecedario-045",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510045,
+     "sort": 245
+    },
+    {
+     "id": "c2-abecedario-046",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 510046,
+     "sort": 246
+    },
+    {
+     "id": "c2-abecedario-047",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 510047,
+     "sort": 247
+    },
+    {
+     "id": "c2-abecedario-048",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 510048,
+     "sort": 248
+    },
+    {
+     "id": "c2-abecedario-049",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 510049,
+     "sort": 249
+    },
+    {
+     "id": "c2-abecedario-050",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 16,
+     "seed": 510050,
+     "sort": 250
+    },
+    {
+     "id": "c2-abecedario-051",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510051,
+     "sort": 251
+    },
+    {
+     "id": "c2-abecedario-052",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510052,
+     "sort": 252
+    },
+    {
+     "id": "c2-abecedario-053",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510053,
+     "sort": 253
+    },
+    {
+     "id": "c2-abecedario-054",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510054,
+     "sort": 254
+    },
+    {
+     "id": "c2-abecedario-055",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 17,
+     "seed": 510055,
+     "sort": 255
+    },
+    {
+     "id": "c2-abecedario-056",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510056,
+     "sort": 256
+    },
+    {
+     "id": "c2-abecedario-057",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510057,
+     "sort": 257
+    },
+    {
+     "id": "c2-abecedario-058",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510058,
+     "sort": 258
+    },
+    {
+     "id": "c2-abecedario-059",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510059,
+     "sort": 259
+    },
+    {
+     "id": "c2-abecedario-060",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 18,
+     "seed": 510060,
+     "sort": 260
+    },
+    {
+     "id": "c2-abecedario-061",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510061,
+     "sort": 261
+    },
+    {
+     "id": "c2-abecedario-062",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510062,
+     "sort": 262
+    },
+    {
+     "id": "c2-abecedario-063",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510063,
+     "sort": 263
+    },
+    {
+     "id": "c2-abecedario-064",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510064,
+     "sort": 264
+    },
+    {
+     "id": "c2-abecedario-065",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510065,
+     "sort": 265
+    },
+    {
+     "id": "c2-abecedario-066",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510066,
+     "sort": 266
+    },
+    {
+     "id": "c2-abecedario-067",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510067,
+     "sort": 267
+    },
+    {
+     "id": "c2-abecedario-068",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510068,
+     "sort": 268
+    },
+    {
+     "id": "c2-abecedario-069",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510069,
+     "sort": 269
+    },
+    {
+     "id": "c2-abecedario-070",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 19,
+     "seed": 510070,
+     "sort": 270
+    },
+    {
+     "id": "c2-abecedario-071",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510071,
+     "sort": 271
+    },
+    {
+     "id": "c2-abecedario-072",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510072,
+     "sort": 272
+    },
+    {
+     "id": "c2-abecedario-073",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510073,
+     "sort": 273
+    },
+    {
+     "id": "c2-abecedario-074",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510074,
+     "sort": 274
+    },
+    {
+     "id": "c2-abecedario-075",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 20,
+     "seed": 510075,
+     "sort": 275
+    },
+    {
+     "id": "c2-abecedario-076",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510076,
+     "sort": 276
+    },
+    {
+     "id": "c2-abecedario-077",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510077,
+     "sort": 277
+    },
+    {
+     "id": "c2-abecedario-078",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510078,
+     "sort": 278
+    },
+    {
+     "id": "c2-abecedario-079",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510079,
+     "sort": 279
+    },
+    {
+     "id": "c2-abecedario-080",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 21,
+     "seed": 510080,
+     "sort": 280
+    },
+    {
+     "id": "c2-abecedario-081",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510081,
+     "sort": 281
+    },
+    {
+     "id": "c2-abecedario-082",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510082,
+     "sort": 282
+    },
+    {
+     "id": "c2-abecedario-083",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 25,
+     "seed": 510083,
+     "sort": 283
+    },
+    {
+     "id": "c2-abecedario-084",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 510084,
+     "sort": 284
+    },
+    {
+     "id": "c2-abecedario-085",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510085,
+     "sort": 285
+    },
+    {
+     "id": "c2-abecedario-086",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 510086,
+     "sort": 286
+    },
+    {
+     "id": "c2-abecedario-087",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 510087,
+     "sort": 287
+    },
+    {
+     "id": "c2-abecedario-088",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 510088,
+     "sort": 288
+    },
+    {
+     "id": "c2-abecedario-089",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 26,
+     "seed": 510089,
+     "sort": 289
+    },
+    {
+     "id": "c2-abecedario-090",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 22,
+     "seed": 510090,
+     "sort": 290
+    },
+    {
+     "id": "c2-abecedario-091",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 510091,
+     "sort": 291
+    },
+    {
+     "id": "c2-abecedario-092",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 510092,
+     "sort": 292
+    },
+    {
+     "id": "c2-abecedario-093",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 510093,
+     "sort": 293
+    },
+    {
+     "id": "c2-abecedario-094",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 510094,
+     "sort": 294
+    },
+    {
+     "id": "c2-abecedario-095",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 23,
+     "seed": 510095,
+     "sort": 295
+    },
+    {
+     "id": "c2-abecedario-096",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 27,
+     "seed": 510096,
+     "sort": 296
+    },
+    {
+     "id": "c2-abecedario-097",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 510097,
+     "sort": 297
+    },
+    {
+     "id": "c2-abecedario-098",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 510098,
+     "sort": 298
+    },
+    {
+     "id": "c2-abecedario-099",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 28,
+     "seed": 510099,
+     "sort": 299
+    },
+    {
+     "id": "c2-abecedario-100",
+     "type": "abecedario",
+     "v": 1,
+     "difficulty": 24,
+     "seed": 510100,
+     "sort": 300
+    }
+   ]
+  }
+ ]
 }
