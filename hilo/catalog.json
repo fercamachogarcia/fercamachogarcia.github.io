@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "hiddenTypes": [],
+  "packs": [
+    {
+      "id": "extra-1",
+      "title": "Extra 1",
+      "premium": true,
+      "levels": [
+        {
+          "id": "extra1-clasico-01",
+          "type": "clasico",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261101,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-clasico-02",
+          "type": "clasico",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261102,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-siluetas-01",
+          "type": "siluetas",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261111,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-siluetas-02",
+          "type": "siluetas",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261112,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-escape-01",
+          "type": "escape",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261121,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-escape-02",
+          "type": "escape",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261122,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-capsulas-01",
+          "type": "capsulas",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261131,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-capsulas-02",
+          "type": "capsulas",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261132,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-conectados-01",
+          "type": "conectados",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261141,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-conectados-02",
+          "type": "conectados",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261142,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-puentes-01",
+          "type": "puentes",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261151,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-puentes-02",
+          "type": "puentes",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261152,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-flechas-01",
+          "type": "flechas",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261161,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-flechas-02",
+          "type": "flechas",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261162,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-diana-01",
+          "type": "diana",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261171,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-diana-02",
+          "type": "diana",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261172,
+          "sort": 102,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-espejo-01",
+          "type": "espejo",
+          "v": 1,
+          "difficulty": 21,
+          "seed": 261181,
+          "sort": 101,
+          "minBuild": 1
+        },
+        {
+          "id": "extra1-espejo-02",
+          "type": "espejo",
+          "v": 1,
+          "difficulty": 22,
+          "seed": 261182,
+          "sort": 102,
+          "minBuild": 1
+        }
+      ]
+    }
+  ]
+}
