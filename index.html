@@ -1,34 +1,490 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fernando Camacho · Apps</title>
-<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 16px;color:#1d2b2f;background:#f6fbfa}</style></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-en="Dash Labs: apps and games for iPhone and iPad">Dash Labs: apps y juegos para iPhone y iPad</title>
+<meta name="description" content="13 apps y juegos gratis de Dash Labs para iPhone y iPad: juegos, herramientas para reuniones, para organizarte y para aprender.">
+<link rel="canonical" href="https://fercamachogarcia.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dash Labs">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://fercamachogarcia.github.io/">
+<meta property="og:title" content="Dash Labs: apps y juegos para iPhone y iPad">
+<meta property="og:description" content="13 apps y juegos gratis de Dash Labs para iPhone y iPad: juegos, herramientas para reuniones, para organizarte y para aprender.">
+<meta property="og:image" content="https://fercamachogarcia.github.io/catalogo/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Íconos de las apps de Dash Labs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="catalogo/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="catalogo/apple-touch-icon.png">
+<meta name="theme-color" content="#bfb2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1440" media="(prefers-color-scheme: dark)">
+<style>
+@font-face{font-family:Sansita;font-weight:800;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+:root {
+  color-scheme: light dark;
+  --bg:#bfb2e6;
+  --card:#fff;
+  --ink:#22164a;
+  --soft:#574b80;
+  --act:#b3134f;
+  --onact:#fff;
+  --flag:#9d8bd6;
+  --flag2:#8b77cb;
+  --focus:#22164a;
+  --chip:#d6cdf1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --bg:#1d1440;
+    --card:#2c2158;
+    --ink:#f2edff;
+    --soft:#beb2e4;
+    --act:#ff9cc0;
+    --onact:#3a0019;
+    --flag:#33266b;
+    --flag2:#42327f;
+    --focus:#fff;
+    --chip:#33266b;
+  }
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --bg:#1d1440;
+  --card:#2c2158;
+  --ink:#f2edff;
+  --soft:#beb2e4;
+  --act:#ff9cc0;
+  --onact:#3a0019;
+  --flag:#33266b;
+  --flag2:#42327f;
+  --focus:#fff;
+  --chip:#33266b;
+}
+
+:root[data-theme=light] {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  font: 17px / 1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html:not(.js) .solo-js {
+  display: none !important;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+a {
+  color: inherit;
+}
+
+h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+h1, h2, h3 {
+  font-family: Sansita, Georgia, serif;
+  font-weight: 800;
+}
+
+header {
+  text-align: center;
+  position: relative;
+}
+
+.flags {
+  display: block;
+  width: 100%;
+  height: 92px;
+}
+
+.lang {
+  position: absolute;
+  right: max(8px, 3vw);
+  top: 92px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.in {
+  max-width: 640px;
+  margin: auto;
+  padding: 46px 16px 0;
+}
+
+h1 {
+  font-size: clamp(52px, 15vw, 84px);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  margin: 12px auto 20px;
+  max-width: 30em;
+  font-size: 18px;
+  text-wrap: balance;
+}
+
+.q {
+  position: relative;
+  display: block;
+}
+.q svg {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin-top: -10px;
+  pointer-events: none;
+}
+.q input {
+  width: 100%;
+  height: 54px;
+  padding: 0 18px 0 50px;
+  border: 0;
+  border-radius: 27px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--card);
+}
+.q input::placeholder {
+  color: var(--soft);
+  opacity: 1;
+}
+
+.cats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+.cats button {
+  min-height: 44px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--chip);
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.cats button b {
+  font-weight: 500;
+  margin-left: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.cats button[aria-pressed=true] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.apps {
+  --n:2;
+  --g:12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--g);
+  max-width: 1240px;
+  margin: 26px auto 0;
+  padding: 0 14px;
+}
+
+.app {
+  position: relative;
+  width: calc((100% - (var(--n) - 1) * var(--g)) / var(--n));
+  background: var(--card);
+  border-radius: 18px;
+  padding: 8px 8px 4px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.app img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 12px;
+}
+.app h3 {
+  font-size: 20px;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.app h3 a {
+  text-decoration: none;
+}
+.app h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+}
+.app h3 a:focus-visible {
+  outline: none;
+}
+.app h3 a:focus-visible::after {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.tx {
+  padding: 12px 4px 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.fr {
+  margin-top: 7px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.me {
+  margin-top: 7px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--soft);
+}
+
+.go {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 12px;
+  background: var(--act);
+  color: var(--onact);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.1;
+  padding: 4px 6px;
+}
+
+.sec {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 14px;
+  font-size: 14px;
+}
+.sec a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.none {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 480px;
+  margin: auto;
+}
+.none h2 {
+  font-size: 26px;
+  line-height: 1.15;
+}
+.none p {
+  margin: 8px 0 18px;
+}
+.none button {
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 24px;
+  font-weight: 700;
+  background: var(--act);
+  color: var(--onact);
+  cursor: pointer;
+}
+
+
+@media (max-width: 480px) {
+  .cats {
+    gap: 7px;
+  }
+  .cats button {
+    padding: 0 11px;
+    font-size: 15px;
+  }
+}
+@media (min-width: 640px) {
+  .apps {
+    --n:3;
+    --g:18px;
+    padding: 0 24px;
+  }
+  .app {
+    padding: 10px 10px 4px;
+  }
+  .app h3 {
+    font-size: 23px;
+  }
+  .fr {
+    font-size: 16px;
+  }
+}
+@media (min-width: 1000px) {
+  .apps {
+    --n:4;
+    --g:22px;
+  }
+}
+@media (min-width: 1200px) {
+  .apps {
+    --n:5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+main { padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+</style>
+<script>document.documentElement.className='js'</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Apps de Dash Labs", "numberOfItems": 13, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "Axolotl Dash", "description": "Desliza el dedo y detén a los ladrones de huevos en los canales.", "url": "https://apps.apple.com/app/id6835009398", "image": "https://fercamachogarcia.github.io/catalogo/iconos/axolotl-dash-512.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Tlacua: Lotería de la tierra", "description": "Un tlacuache defiende la tierra de las plagas con cartas de lotería.", "url": "https://apps.apple.com/app/id6842501895", "image": "https://fercamachogarcia.github.io/catalogo/iconos/tlacua-512.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "Hilo de Ariadna: Laberintos", "description": "Traza un hilo desde la entrada hasta la salida de cada laberinto.", "url": "https://apps.apple.com/app/id6839750384", "image": "https://fercamachogarcia.github.io/catalogo/iconos/hilo-512.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "Slot Racing: Mini Track", "description": "Acelera con un botón y suelta antes de la curva para no salirte del riel.", "url": "https://apps.apple.com/app/id6837571799", "image": "https://fercamachogarcia.github.io/catalogo/iconos/slot-racing-512.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "Pizarra Dominó: Marcador", "description": "Lleva el marcador de la mesa y cuenta las fichas que quedaron.", "url": "https://apps.apple.com/app/id6840451987", "image": "https://fercamachogarcia.github.io/catalogo/iconos/pizarra-domino-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "Bingo Kermés: Cantador", "description": "Tú animas la fiesta y la app canta los números en español o inglés.", "url": "https://apps.apple.com/app/id6840511349", "image": "https://fercamachogarcia.github.io/catalogo/iconos/bingo-kermes-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareApplication", "name": "Banquero de Mesa", "description": "El banco digital para tus juegos de mesa, con dinero ficticio.", "url": "https://apps.apple.com/app/id6840778632", "image": "https://fercamachogarcia.github.io/catalogo/iconos/banquero-de-mesa-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareApplication", "name": "Cascarita: Marcador y Equipos", "description": "Reloj, goles y rotación de equipos para la cascarita entre amigos.", "url": "https://apps.apple.com/app/id6840796578", "image": "https://fercamachogarcia.github.io/catalogo/iconos/cascarita-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "SoftwareApplication", "name": "Libreta de Tandas", "description": "Anota quién cobra y quién ya pagó en tu tanda. No mueve dinero.", "url": "https://apps.apple.com/app/id6842661483", "image": "https://fercamachogarcia.github.io/catalogo/iconos/tandas-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "SoftwareApplication", "name": "Semáforo de Tiempo", "description": "La pantalla pasa de verde a amarillo y rojo conforme se acaba el tiempo.", "url": "https://apps.apple.com/app/id6845070232", "image": "https://fercamachogarcia.github.io/catalogo/iconos/semaforo-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "SoftwareApplication", "name": "Kit de Boda: Planeador", "description": "Calcula bebidas y comida, lleva tus pagos y arma el horario de tu boda.", "url": "https://apps.apple.com/app/id6845602684", "image": "https://fercamachogarcia.github.io/catalogo/iconos/kit-boda-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "SoftwareApplication", "name": "Musas: Quiz de Cultura", "description": "Un quiz en español para jugar unos minutos al día y aprender algo.", "url": "https://apps.apple.com/app/id6847636266", "image": "https://fercamachogarcia.github.io/catalogo/iconos/musas-512.webp", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "SoftwareApplication", "name": "Chamba English", "description": "Frases cortas de obra con audio y la pronunciación como suena en español.", "url": "https://apps.apple.com/app/id6839417662", "image": "https://fercamachogarcia.github.io/catalogo/iconos/chamba-english-512.webp", "operatingSystem": "iOS", "applicationCategory": "MobileApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}]}</script>
+</head>
 <body>
-<h1>Fernando Camacho · Apps</h1>
-<h2>Axolotl Dash</h2>
-<p>Juego de arcade para iPhone: protege los huevos de tu ajolote en los canales de Xochimilco. / Arcade game for iPhone: protect your axolotl's eggs in the canals of Xochimilco.</p>
-<p><a href="https://apps.apple.com/app/id6835009398">App Store</a> · <a href="https://fercamachogarcia.github.io/axolotl-dash-privacy/">Política de privacidad / Privacy Policy</a></p>
-<h2>Pizarra Dominó</h2>
-<p>Marcador de dominó para iPhone: parejas o de 2 a 4 jugadores, contar fichas en un toque e historial de la noche. / Dominoes scorekeeper for iPhone.</p>
-<p><a href="https://fercamachogarcia.github.io/pizarra-domino/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Banquero de Mesa</h2>
-<p>Banco digital para juegos de mesa en iPhone y iPad: saldos, transferencias e historial con dinero ficticio. / Digital banker for board games on iPhone and iPad.</p>
-<p><a href="https://fercamachogarcia.github.io/banquero-de-mesa/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Cascarita: Marcador y Equipos</h2>
-<p>Marcador para cascaritas con "el que gana se queda" en iPhone y iPad: reloj, goles, rotación de equipos y tabla de la jornada. / Scoreboard for pickup soccer with "winner stays on" for iPhone and iPad.</p>
-<p><a href="https://fercamachogarcia.github.io/cascarita/">Soporte / Support</a> · <a href="https://fercamachogarcia.github.io/cascarita/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Tlacua: Lotería de la tierra</h2>
-<p>Juego de acción para iPhone: un tlacuache defiende la tierra de las plagas con cartas de lotería. / Action game for iPhone: a tlacuache defends the land from pests with lottery cards.</p>
-<p><a href="https://fercamachogarcia.github.io/tlacua/">Soporte / Support</a> · <a href="https://fercamachogarcia.github.io/tlacua/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Libreta de Tandas</h2>
-<p>Libreta para organizar tandas y cundinas en iPhone y iPad: turnos, quién ya pagó y recordatorios. No maneja dinero. / Notebook to organize tandas (rotating savings circles) on iPhone and iPad: turns, who has paid and reminders. It never handles money.</p>
-<p><a href="https://fercamachogarcia.github.io/tandas/">Soporte / Support</a> · <a href="https://fercamachogarcia.github.io/tandas/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Semáforo de Tiempo</h2>
-<p>Temporizador a pantalla completa que cambia de verde a amarillo y a rojo para exposiciones, debates y juntas en iPhone y iPad, con turnos e historial. / Full-screen timer that turns green, yellow and red for speeches, debates and meetings on iPhone and iPad, with turns and history.</p>
-<p><a href="https://fercamachogarcia.github.io/semaforo/">Soporte / Support</a> · <a href="https://fercamachogarcia.github.io/semaforo/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<h2>Kit de Boda: Planeador</h2>
-<p>Herramientas para organizar tu boda en iPhone y iPad: bebidas, comida, presupuesto, cronograma, día de la boda, listas y padrinos. / Tools to organize your wedding on iPhone and iPad: drinks, food, budget, timeline, wedding day, checklists and wedding party.</p>
-<p><a href="https://fercamachogarcia.github.io/kit-boda/">Soporte / Support</a> · <a href="https://fercamachogarcia.github.io/kit-boda/privacidad.html">Política de privacidad / Privacy Policy</a></p>
-<p>Contacto / Contact: fercamacho.garcia.dev@gmail.com</p>
-</body></html>
-
-
+<header><svg class="flags" aria-hidden="true" focusable="false"><defs><pattern id="pp" width="240" height="92" patternUnits="userSpaceOnUse"><g transform="translate(0)"><path fill="var(--flag)" fill-rule="evenodd" d="M3 6H117V72q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0ZM60 40Q80.7 32.5 85.0 40.0Q80.7 47.5 60 40ZM60 40Q79.9 49.3 77.7 57.7Q69.3 59.9 60 40ZM60 40Q67.5 60.7 60.0 65.0Q52.5 60.7 60 40ZM60 40Q50.7 59.9 42.3 57.7Q40.1 49.3 60 40ZM60 40Q39.3 47.5 35.0 40.0Q39.3 32.5 60 40ZM60 40Q40.1 30.7 42.3 22.3Q50.7 20.1 60 40ZM60 40Q52.5 19.3 60.0 15.0Q67.5 19.3 60 40ZM60 40Q69.3 20.1 77.7 22.3Q79.9 30.7 60 40ZM14 12L18 18L14 24L10 18ZM14 56L18 62L14 68L10 62ZM106 12L110 18L106 24L102 18ZM106 56L110 62L106 68L102 62ZM9.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM28.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM47.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM66.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM85.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM104.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0Z"/></g><g transform="translate(120)"><path fill="var(--flag2)" fill-rule="evenodd" d="M3 6H117V72q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0q-9.5 16-19 0ZM60 16L69 40L60 64L51 40ZM32 25L39 40L32 55L25 40ZM88 25L95 40L88 55L81 40ZM42 24a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM70 24a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM42 56a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM70 56a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM14 12L18 18L14 24L10 18ZM14 56L18 62L14 68L10 62ZM106 12L110 18L106 24L102 18ZM106 56L110 62L106 68L102 62ZM9.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM28.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM47.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM66.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM85.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0ZM104.3 72a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0Z"/></g><path d="M0 6H240" stroke="var(--ink)" stroke-width="2"/></pattern></defs><rect width="100%" height="92" fill="url(#pp)"/></svg>
+<button type="button" class="lang solo-js" lang="en">English</button>
+<div class="in">
+<h1>Dash Labs</h1>
+<p class="lead" data-en="Games and simple tools for iPhone and iPad. All free to download.">Juegos y herramientas sencillas para iPhone y iPad. Todas se descargan gratis.</p>
+<label class="q solo-js"><span class="sr" data-en="Search apps">Buscar apps</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Busca: futbol, boda, inglés" data-ph="Search: soccer, wedding, maze"></label>
+<div class="cats solo-js" role="group" aria-label="Categorías" data-al="Categories"><button type="button" data-k="" aria-pressed="true"><span data-en="All">Todas</span><b>13</b></button><button type="button" data-k="juegos" aria-pressed="false"><span data-en="Games">Juegos</span><b>5</b></button><button type="button" data-k="reuniones" aria-pressed="false"><span data-en="For gatherings">Para reuniones</span><b>4</b></button><button type="button" data-k="organizar" aria-pressed="false"><span data-en="Organize">Organizar</span><b>3</b></button><button type="button" data-k="aprender" aria-pressed="false"><span data-en="Learn">Aprender</span><b>2</b></button></div>
+</div>
+</header>
+<main>
+<h2 class="sr">Apps</h2>
+<ul class="apps">
+<li class="app" data-c="juegos" data-s="axolotl dash axolotl dash protege los huevos del canal guard the eggs in xochimilco desliza el dedo y deten a los ladrones de huevos en los canales. swipe to stop the egg thieves in the canals. ajolote arcade xochimilco accion juegos games"><img src="catalogo/iconos/axolotl-dash-256.webp" srcset="catalogo/iconos/axolotl-dash-256.webp 256w, catalogo/iconos/axolotl-dash-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6835009398" data-en="Axolotl Dash">Axolotl Dash</a></h3><p class="fr" data-en="Swipe to stop the egg thieves in the canals.">Desliza el dedo y detén a los ladrones de huevos en los canales.</p><p class="me" data-en="Games. For iPhone">Juegos. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/axolotl-dash-privacy/" data-en="Privacy" aria-label="Privacidad de Axolotl Dash" data-al="Axolotl Dash privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="juegos" data-s="tlacua: loteria de la tierra tlacua: loteria de la tierra dispara, esquiva y ¡loteria! shoot, dodge and call loteria un tlacuache defiende la tierra de las plagas con cartas de loteria. a tlacuache defends the land from pests with loteria cards. tlacuache loteria disparos accion milpa juegos games"><img src="catalogo/iconos/tlacua-256.webp" srcset="catalogo/iconos/tlacua-256.webp 256w, catalogo/iconos/tlacua-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6842501895" data-en="Tlacua: Lotería de la tierra">Tlacua: Lotería de la tierra</a></h3><p class="fr" data-en="A tlacuache defends the land from pests with lotería cards.">Un tlacuache defiende la tierra de las plagas con cartas de lotería.</p><p class="me" data-en="Games. For iPhone">Juegos. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/tlacua/" data-en="Support" aria-label="Soporte de Tlacua: Lotería de la tierra" data-al="Tlacua: Lotería de la tierra support">Soporte</a><a href="https://fercamachogarcia.github.io/tlacua/privacidad.html" data-en="Privacy" aria-label="Privacidad de Tlacua: Lotería de la tierra" data-al="Tlacua: Lotería de la tierra privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="juegos" data-s="hilo de ariadna: laberintos hilo de ariadna: laberintos 1,100 niveles con tu dedo 1,100 levels at your fingertip traza un hilo desde la entrada hasta la salida de cada laberinto. trace a thread from the entrance to the exit of each maze. laberinto puzzle mazes niveles juegos games"><img src="catalogo/iconos/hilo-256.webp" srcset="catalogo/iconos/hilo-256.webp 256w, catalogo/iconos/hilo-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6839750384" data-en="Hilo de Ariadna: Laberintos">Hilo de Ariadna: Laberintos</a></h3><p class="fr" data-en="Trace a thread from the entrance to the exit of each maze.">Traza un hilo desde la entrada hasta la salida de cada laberinto.</p><p class="me" data-en="Games. For iPhone">Juegos. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/hilo/privacidad.html" data-en="Privacy" aria-label="Privacidad de Hilo de Ariadna: Laberintos" data-al="Hilo de Ariadna: Laberintos privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="juegos" data-s="slot racing: mini track slot racing: mini track pistas slot, rizos y saltos slot cars, loops and jumps acelera con un boton y suelta antes de la curva para no salirte del riel. one button: speed up and let go before the corner. carreras autos coches pista juegos games"><img src="catalogo/iconos/slot-racing-256.webp" srcset="catalogo/iconos/slot-racing-256.webp 256w, catalogo/iconos/slot-racing-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6837571799" data-en="Slot Racing: Mini Track">Slot Racing: Mini Track</a></h3><p class="fr" data-en="One button: speed up and let go before the corner.">Acelera con un botón y suelta antes de la curva para no salirte del riel.</p><p class="me" data-en="Games. For iPhone">Juegos. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/slotracing-privacy/" data-en="Privacy" aria-label="Privacidad de Slot Racing: Mini Track" data-al="Slot Racing: Mini Track privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="reuniones" data-s="pizarra domino: marcador domino chalkboard: scorer anota parejas y contar rapido score keeper for teams &amp; tiles lleva el marcador de la mesa y cuenta las fichas que quedaron. keep the table&#x27;s score and count the leftover tiles. domino puntos fichas parejas anotador para reuniones for gatherings"><img src="catalogo/iconos/pizarra-domino-256.webp" srcset="catalogo/iconos/pizarra-domino-256.webp 256w, catalogo/iconos/pizarra-domino-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6840451987" data-en="Domino Chalkboard: Scorer">Pizarra Dominó: Marcador</a></h3><p class="fr" data-en="Keep the table&#x27;s score and count the leftover tiles.">Lleva el marcador de la mesa y cuenta las fichas que quedaron.</p><p class="me" data-en="For gatherings. For iPhone">Para reuniones. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/pizarra-domino/privacidad.html" data-en="Privacy" aria-label="Privacidad de Pizarra Dominó: Marcador" data-al="Domino Chalkboard: Scorer privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="reuniones" data-s="bingo kermes: cantador bingo kermes: cantador bombo de bingo con voz grabada bingo caller with voice tu animas la fiesta y la app canta los numeros en espanol o ingles. you host and the app calls the numbers in english or spanish. tombola numeros cartones fiesta para reuniones for gatherings"><img src="catalogo/iconos/bingo-kermes-256.webp" srcset="catalogo/iconos/bingo-kermes-256.webp 256w, catalogo/iconos/bingo-kermes-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6840511349" data-en="Bingo Kermés: Cantador">Bingo Kermés: Cantador</a></h3><p class="fr" data-en="You host and the app calls the numbers in English or Spanish.">Tú animas la fiesta y la app canta los números en español o inglés.</p><p class="me" data-en="For gatherings. For iPhone and iPad">Para reuniones. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/bingo-kermes/privacidad.html" data-en="Privacy" aria-label="Privacidad de Bingo Kermés: Cantador" data-al="Bingo Kermés: Cantador privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="reuniones" data-s="banquero de mesa banquero de mesa dinero para juegos de mesa board game money banker el banco digital para tus juegos de mesa, con dinero ficticio. a digital bank for your board games, with pretend money. banco billetes juego de mesa saldo para reuniones for gatherings"><img src="catalogo/iconos/banquero-de-mesa-256.webp" srcset="catalogo/iconos/banquero-de-mesa-256.webp 256w, catalogo/iconos/banquero-de-mesa-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6840778632" data-en="Banquero de Mesa">Banquero de Mesa</a></h3><p class="fr" data-en="A digital bank for your board games, with pretend money.">El banco digital para tus juegos de mesa, con dinero ficticio.</p><p class="me" data-en="For gatherings. For iPhone and iPad">Para reuniones. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/banquero-de-mesa/" data-en="Support" aria-label="Soporte de Banquero de Mesa" data-al="Banquero de Mesa support">Soporte</a><a href="https://fercamachogarcia.github.io/banquero-de-mesa/privacidad.html" data-en="Privacy" aria-label="Privacidad de Banquero de Mesa" data-al="Banquero de Mesa privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="reuniones" data-s="cascarita: marcador y equipos cascarita: marcador y equipos el que gana se queda winner stays on scoreboard reloj, goles y rotacion de equipos para la cascarita entre amigos. clock, goals and team rotation for pickup soccer. futbol futbol reta goles equipos soccer para reuniones for gatherings"><img src="catalogo/iconos/cascarita-256.webp" srcset="catalogo/iconos/cascarita-256.webp 256w, catalogo/iconos/cascarita-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6840796578" data-en="Cascarita: Marcador y Equipos">Cascarita: Marcador y Equipos</a></h3><p class="fr" data-en="Clock, goals and team rotation for pickup soccer.">Reloj, goles y rotación de equipos para la cascarita entre amigos.</p><p class="me" data-en="For gatherings. For iPhone and iPad">Para reuniones. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/cascarita/" data-en="Support" aria-label="Soporte de Cascarita: Marcador y Equipos" data-al="Cascarita: Marcador y Equipos support">Soporte</a><a href="https://fercamachogarcia.github.io/cascarita/privacidad.html" data-en="Privacy" aria-label="Privacidad de Cascarita: Marcador y Equipos" data-al="Cascarita: Marcador y Equipos privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="organizar" data-s="libreta de tandas libreta de tandas turnos, pagos y recordatorios tanda &amp; rosca turns, payments anota quien cobra y quien ya pago en tu tanda. no mueve dinero. track who collects and who has paid. it never handles money. tanda cundina ahorro turnos rosca organizar organize"><img src="catalogo/iconos/tandas-256.webp" srcset="catalogo/iconos/tandas-256.webp 256w, catalogo/iconos/tandas-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6842661483" data-en="Libreta de Tandas">Libreta de Tandas</a></h3><p class="fr" data-en="Track who collects and who has paid. It never handles money.">Anota quién cobra y quién ya pagó en tu tanda. No mueve dinero.</p><p class="me" data-en="Organize. For iPhone and iPad">Organizar. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/tandas/" data-en="Support" aria-label="Soporte de Libreta de Tandas" data-al="Libreta de Tandas support">Soporte</a><a href="https://fercamachogarcia.github.io/tandas/privacidad.html" data-en="Privacy" aria-label="Privacidad de Libreta de Tandas" data-al="Libreta de Tandas privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="organizar" data-s="semaforo de tiempo traffic light speech timer exposiciones, debates y juntas speech &amp; debate turn timer la pantalla pasa de verde a amarillo y rojo conforme se acaba el tiempo. the screen turns green, yellow and red as time runs out. temporizador cronometro timer clase escuela maestros organizar organize"><img src="catalogo/iconos/semaforo-256.webp" srcset="catalogo/iconos/semaforo-256.webp 256w, catalogo/iconos/semaforo-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6845070232" data-en="Traffic Light Speech Timer">Semáforo de Tiempo</a></h3><p class="fr" data-en="The screen turns green, yellow and red as time runs out.">La pantalla pasa de verde a amarillo y rojo conforme se acaba el tiempo.</p><p class="me" data-en="Organize. For iPhone and iPad">Organizar. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/semaforo/" data-en="Support" aria-label="Soporte de Semáforo de Tiempo" data-al="Traffic Light Speech Timer support">Soporte</a><a href="https://fercamachogarcia.github.io/semaforo/privacidad.html" data-en="Privacy" aria-label="Privacidad de Semáforo de Tiempo" data-al="Traffic Light Speech Timer privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="organizar" data-s="kit de boda: planeador wedding kit: planner tools bebidas, presupuesto y horario drinks, budget &amp; day timeline calcula bebidas y comida, lleva tus pagos y arma el horario de tu boda. plan drinks and food, track payments and build your wedding timeline. boda novios fiesta invitados padrinos calculadora organizar organize"><img src="catalogo/iconos/kit-boda-256.webp" srcset="catalogo/iconos/kit-boda-256.webp 256w, catalogo/iconos/kit-boda-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6845602684" data-en="Wedding Kit: Planner Tools">Kit de Boda: Planeador</a></h3><p class="fr" data-en="Plan drinks and food, track payments and build your wedding timeline.">Calcula bebidas y comida, lleva tus pagos y arma el horario de tu boda.</p><p class="me" data-en="Organize. For iPhone and iPad">Organizar. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/kit-boda/" data-en="Support" aria-label="Soporte de Kit de Boda: Planeador" data-al="Wedding Kit: Planner Tools support">Soporte</a><a href="https://fercamachogarcia.github.io/kit-boda/privacidad.html" data-en="Privacy" aria-label="Privacidad de Kit de Boda: Planeador" data-al="Wedding Kit: Planner Tools privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="aprender juegos" data-s="musas: quiz de cultura musas: culture quiz arte, ciencia, historia y mas art, science, history &amp; more un quiz en espanol para jugar unos minutos al dia y aprender algo. a daily few-minute quiz where every answer teaches you something. trivia preguntas arte libros poesia mitos aprender learn juegos games"><img src="catalogo/iconos/musas-256.webp" srcset="catalogo/iconos/musas-256.webp 256w, catalogo/iconos/musas-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6847636266" data-en="Musas: Culture Quiz">Musas: Quiz de Cultura</a></h3><p class="fr" data-en="A daily few-minute quiz where every answer teaches you something.">Un quiz en español para jugar unos minutos al día y aprender algo.</p><p class="me" data-en="Learn, games. For iPhone and iPad">Aprender, juegos. Para iPhone y iPad</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/musas/" data-en="Support" aria-label="Soporte de Musas: Quiz de Cultura" data-al="Musas: Culture Quiz support">Soporte</a><a href="https://fercamachogarcia.github.io/musas/privacidad.html" data-en="Privacy" aria-label="Privacidad de Musas: Quiz de Cultura" data-al="Musas: Culture Quiz privacy">Privacidad</a></div></div></li>
+<li class="app" data-c="aprender" data-s="chamba english chamba english ingles para la obra, con audio jobsite english with audio frases cortas de obra con audio y la pronunciacion como suena en espanol. short jobsite english phrases with audio, for spanish speakers. ingles trabajo construccion frases obra aprender learn"><img src="catalogo/iconos/chamba-english-256.webp" srcset="catalogo/iconos/chamba-english-256.webp 256w, catalogo/iconos/chamba-english-512.webp 512w" sizes="(min-width:1200px) 210px, (min-width:640px) 30vw, 45vw" width="256" height="256" alt="" loading="lazy" decoding="async"><div class="tx"><h3><a href="https://apps.apple.com/app/id6839417662" data-en="Chamba English">Chamba English</a></h3><p class="fr" data-en="Short jobsite English phrases with audio, for Spanish speakers.">Frases cortas de obra con audio y la pronunciación como suena en español.</p><p class="me" data-en="Learn. For iPhone">Aprender. Para iPhone</p><span aria-hidden="true" class="go" data-en="View on App Store">Ver en App Store</span><div class="sec"><a href="https://fercamachogarcia.github.io/chamba-english-legal/privacidad.html" data-en="Privacy" aria-label="Privacidad de Chamba English" data-al="Chamba English privacy">Privacidad</a></div></div></li>
+</ul>
+<div class="none" hidden><h2 data-en="No apps match">Ninguna app coincide</h2><p data-en="Try another word or go back to the full list.">Prueba con otra palabra o vuelve a la lista completa.</p><button type="button" class="all" data-en="Show all apps">Ver todas las apps</button></div>
+<p class="sr" id="cuenta" aria-live="polite"></p>
+</main>
+<script>
+(function(){
+var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+var cats=$$('.cats button'),apps=$$('.app'),q=document.getElementById('q'),none=document.querySelector('.none'),live=document.getElementById('cuenta'),lb=document.querySelector('.lang');
+var saved=get('idioma'),nav=(navigator.languages&&navigator.languages[0])||navigator.language||'es';
+var lang=saved==='es'||saved==='en'?saved:(/^es/i.test(nav)?'es':'en'),cat='';
+// el español se toma del propio HTML; el inglés va en los atributos data-*
+var T=$$('[data-en]').map(function(el){return [el,el.textContent,el.getAttribute('data-en')]});
+var A=[];
+[['data-al','aria-label'],['data-ph','placeholder']].forEach(function(p){$$('['+p[0]+']').forEach(function(el){A.push([el,p[1],el.getAttribute(p[1]),el.getAttribute(p[0])])})});
+function idioma(){
+  var en=lang==='en';document.documentElement.lang=lang;
+  T.forEach(function(x){x[0].textContent=x[en?2:1]});
+  A.forEach(function(x){x[0].setAttribute(x[1],x[en?3:2])});
+  lb.textContent=en?'Español':'English';lb.lang=en?'es':'en';
+}
+function filtra(){
+  var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;
+  apps.forEach(function(a){
+    var s=a.getAttribute('data-s');
+    var ok=(!cat||a.getAttribute('data-c').split(' ').indexOf(cat)>-1)&&w.every(function(x){return s.indexOf(x)>-1});
+    a.hidden=!ok;if(ok)n++;
+  });
+  none.hidden=n>0;
+  live.textContent=w.length||cat?n+(n===1?' app':' apps'):'';
+  cats.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-k')===cat))});
+}
+function hash(){
+  var h=location.hash.slice(1).toLowerCase();
+  cat=cats.some(function(b){return b.getAttribute('data-k')===h})?h:'';
+  filtra();
+}
+function pon(c){cat=c;try{history.replaceState(null,'',c?'#'+c:location.pathname+location.search)}catch(e){}filtra()}
+q.addEventListener('input',filtra);
+q.addEventListener('keydown',function(e){if(e.key==='Enter')q.blur()});
+cats.forEach(function(b){b.addEventListener('click',function(){pon(b.getAttribute('data-k'))})});
+document.querySelector('.all').addEventListener('click',function(){q.value='';pon('');q.focus()});
+lb.addEventListener('click',function(){lang=lang==='en'?'es':'en';put('idioma',lang);idioma()});
+addEventListener('hashchange',hash);
+idioma();hash();
+})();
+</script>
+</body>
+</html>
